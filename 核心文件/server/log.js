@@ -15,4 +15,4 @@ process.env.SAIG_LOG='1'
 console.log(new Date().toISOString()+'  知序  /  企业 AI 诊断台')
 console.log('Node.js '+process.version+'  '+process.platform+' '+process.arch)
 console.log('日志  logs/'+filename)
-console.log('启动命令  node --disable-warning=ExperimentalWarning --import ./server/log.js --env-file-if-exists=.env.local server/main.js'+(process.argv.includes('--open')?' --open':''))
+console.log('启动命令  node '+process.execArgv.filter(a=>['--disable-warning=ExperimentalWarning','--import','./server/log.js','--env-file=.env.local'].includes(a)).join(' ')+' server/main.js'+(process.argv.includes('--open')?' --open':''))
