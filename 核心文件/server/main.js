@@ -64,6 +64,8 @@ export const server=http.createServer(async(req,res)=>{
     const path=new URL(req.url,url).pathname
     const get=req.method==='GET'
     const demo=process.env.SAIG_PUBLIC_DEMO==='1'
+    const hosted=!demo&&process.env.SAIG_HOSTED==='1'
+    if(hosted&&/^\/api\/(line|pair|voice|model)(?:\/|$)/.test(path))fail(403,'HOSTED','此功能仅供本地版使用。')
     if(demo&&path.startsWith('/api/')&&!/^\/api\/(?:sessions(?:\/[\w-]+(?:\/(?:turn|report))?)?|reports\/[\w-]+(?:\.pdf)?|health|launcher)$/.test(path))
       fail(403,'DEMO','请使用本地完整版。')
     if(get && !path.startsWith('/api/')) {
@@ -71,6 +73,7 @@ export const server=http.createServer(async(req,res)=>{
       const type=mime[file.split('.').pop()]
       if(type && /^[a-z\d_-]+(?:\/[a-z\d_-]+)*\.[a-z\d]+$/i.test(file)){
         const bytes=await readFile(new URL(file==='guard.js'?'./llm/guard.js':'../web/'+file,import.meta.url)).catch(()=>null)
+        if(bytes&&hosted&&file==='index.html')return send(Buffer.from(bytes.toString().replace('<html lang="zh-CN">','<html lang="zh-CN" data-hosted="true">')),type)
         if(bytes&&demo&&file==='index.html')return send(Buffer.from(bytes.toString().replace('<html lang="zh-CN">','<html lang="zh-CN" data-demo="true">')),type)
         if(bytes) return send(file==='guard.js'?Buffer.from(bytes.toString().replace('export {SAIGGuard};','')):bytes,type)
       }

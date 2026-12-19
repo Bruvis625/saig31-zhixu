@@ -110,7 +110,7 @@ with tempfile.TemporaryDirectory(prefix='saig31-public-') as temp,sync_playwrigh
     for f in (root/'delivery/examples').glob('*.pdf'):shutil.copyfile(f,examples/f.name)
     files=[p for p in folder.rglob('*') if p.is_file()]
     assert len(files)==10
-    out=dest/'GitHub公开版.zip'
+    out=dest/'离线预览版.zip'
     with zipfile.ZipFile(out,'w',compression=zipfile.ZIP_DEFLATED) as z:
         for f in files:
             if f.suffix in ('.html','.md'):assert not re.search(r'sk-[a-zA-Z0-9_-]{20,}|C:[/\\]Users|\.dpapi|LLM_API_KEY',f.read_text('utf8'),re.I)

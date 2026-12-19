@@ -44,7 +44,7 @@ function clock(){
 setInterval(clock,1000);
 function topbar(){
   const replay=s?.mode==='replay';
-  tools.innerHTML=(s?.cloudConsent&&!r?'<button id="revoke" title="停止后续云端分析，已发内容无法收回">改用本机</button>':'')+(s?'<button id="new">返回首页</button>'+(replay?'':'<span class="timer">'+icon('time')+' <span id="clock"></span></span>'):'')+
+  tools.innerHTML=(s?.cloudConsent&&!r?'<button id="revoke" title="停止后续云端分析，已发内容无法收回">改用规则</button>':'')+(s?'<button id="new">返回首页</button>'+(replay?'':'<span class="timer">'+icon('time')+' <span id="clock"></span></span>'):'')+
     '<span class="state">'+esc(replay?'虚构案例回放':s?({rules:'本地规则',rule:'本地规则',llm:'云端模型',fallback:'规则降级'}[s.engine]||s.engine||'本地规则'):(h.model?'云端可选':'本地规则模式'))+'</span>';
   if(!s){
     const status=document.createElement('button');
@@ -76,7 +76,7 @@ function topbar(){
     settings.className='serviceTools';
     settings.innerHTML='<summary>设置</summary><div><div id="textSettings"></div></div>';
     settings.lastChild.append(tools.querySelector('.state'),status,model);
-    if(!document.documentElement.dataset.demo)tools.append(settings);
+    if(!document.documentElement.dataset.demo&&!document.documentElement.dataset.hosted)tools.append(settings);
     privacy();
   }
   clock();
@@ -121,6 +121,11 @@ function landing(){
     actions.nextElementSibling.textContent='在线演示使用本机规则和虚构案例，请勿填写真实隐私。实时语音和云端模型请在本地完整版中配置。'
     actions.replaceChildren($('#start'))
     $('#start').className='primary'
+  }
+  if(document.documentElement.dataset.hosted){
+    const actions=main.querySelector('.startActions')
+    actions.querySelector('.moreCalls').replaceChildren(actions.querySelector('summary'),actions.querySelector('a'))
+    actions.nextElementSibling.textContent='点击文字诊断即同意 DeepSeek 分析回答和画像。语音诊断使用千问实时通话，双方录音默认保存在此浏览器，报告由 DeepSeek 分析。请先征得在场人员同意。会话和报告暂存服务器，请勿输入隐私或商业机密。'
   }
   privacy();showRecent();window.scrollTo(0,0)
   const archive=document.createElement('div')
@@ -168,7 +173,7 @@ function render(){
   </div></aside>
   </div>`);
   $('#thread').scrollTop=$('#thread').scrollHeight;
-  if(document.documentElement.dataset.demo){$('#mic').hidden=true;main.querySelector('.audio').hidden=true}
+  if(document.documentElement.dataset.demo||document.documentElement.dataset.hosted){$('#mic').hidden=true;main.querySelector('.audio').hidden=true}
   $('#answer').focus({preventScroll:true});
   draft($('#answer'),cancelAudio);
   $('#answer').onkeydown=e=>{if(!e.isComposing&&e.key==='Enter'&&!e.shiftKey){e.preventDefault();$('#send').click()}};
@@ -213,7 +218,7 @@ function details(a){
 function report(){
  const a=r.recommendations[selected];
  frame(2,`<div class="row reportTitle"><div><h1>${esc(r.company)}${r.fictional?' · 虚构案例':''}</h1></div>
- ${s.omni||document.documentElement.dataset.demo?'':'<button id="speak">'+icon('sound')+' 播报重点</button>'}<button id="backProfile">修改画像</button><button id="download" class="primary">${icon('download')} 下载 PDF</button></div>
+ ${s.omni||document.documentElement.dataset.hosted||document.documentElement.dataset.demo?'':'<button id="speak">'+icon('sound')+' 播报重点</button>'}<button id="backProfile">修改画像</button><button id="download" class="primary">${icon('download')} 下载 PDF</button></div>
  <p class="origin">方案来源 · ${esc(r.source)}</p><details class="summary"><summary>企业现状与约束</summary>${esc(r.summary)}
  ${r.constraints.length?'<br>约束 · '+esc(r.constraints.join('、')):''}${r.unknowns.length?'<br>待确认 · '+esc(r.unknowns.join('、')):''}</details>
  ${!r.diagnosis&&r.firstUse?'<p class="firstUse"><b>先从这里开始</b>　'+esc(r.firstUse)+'</p>':''}
@@ -276,7 +281,7 @@ async function restore(){
 async function create(caseId){
  cancelAudio();
  const started=Date.now();
- s=await api('sessions',{mode:caseId?'replay':'live',caseId,cloudConsent:!caseId&&!!$('#cloud')?.checked});
+ s=await api('sessions',{mode:caseId?'replay':'live',caseId,cloudConsent:!caseId&&!!(document.documentElement.dataset.hosted||$('#cloud')?.checked)});
  start=started;end=0;persist();if(caseId){selected=0;tab='recommend';await generate();if(!history.state?.caseId)history.pushState({caseId},'');return}render();if(!muted)play();
 }
 function turn(action,text='',field){
