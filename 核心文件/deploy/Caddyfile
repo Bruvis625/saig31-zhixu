@@ -1,0 +1,20 @@
+{$DOMAIN} {
+  @foreign {
+    header Origin *
+    not header Origin https://{$DOMAIN}
+  }
+  @local path /api/pair* /api/voice/* /api/omni/connect /api/omni/refresh /api/line* /api/model/*
+  @home path / /index.html
+  route {
+    respond @foreign 403
+    respond @local 403
+    request_body {
+      max_size 128KB
+    }
+    request_header @home -Sec-Fetch-Site
+    reverse_proxy 127.0.0.1:3131 {
+      header_up Host 127.0.0.1:3131
+      header_up Origin "^https://.+$" "http://127.0.0.1:3131"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+*
+!server/
+!web/
+!contracts/
+!cases/
+!database/
+!package*.json
+database/runtime/
+**/__pycache__/
+**/*.dpapi
+**/.env*
+**/*.pem
