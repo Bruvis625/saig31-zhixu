@@ -1,6 +1,7 @@
 import { randomUUID } from 'node:crypto'
 import { fields, fail, validate, prohibited } from '../contracts/index.js'
-import { createSession, turn, labels, nativeReview } from './interview/index.js'
+import { openStorage } from './storage.js'
+import { createSession, turn, labels, nativeReview, interviewState, resumeInterview } from './interview/index.js'
 import { liveReply, design } from './llm/live.js'
 import { cases } from '../cases/index.js'
 import { recommend } from './catalog/index.js'
@@ -8,11 +9,42 @@ import { pricingVersion, scopePlan } from './pricing/index.js'
 
 const sessions=new Map(), reports=new Map()
 const ttl=4*60*60*1000
-function expire() {
-  for(const [id,e] of sessions) if(Date.now()-e.last>ttl && !e.busy) {
-    reports.delete(e.session.reportId)
-    sessions.delete(id)
+// The standalone, offline HTML bundle omits Node imports. The server always opens SQLite.
+const storage=typeof openStorage==='function'?openStorage():null
+function restoreRow({session,meta,last,report}){
+  resumeInterview(session,meta)
+  sessions.set(session.id,{session,last,busy:false})
+  if(report)reports.set(report.id,report)
+}
+if(storage)for(const row of storage.restore(Date.now()-ttl))restoreRow(row)
+
+function save(s){
+  const e=sessions.get(s.id)
+  e.last=Date.now()
+  if(!storage)return
+  try{
+    storage.write(s,interviewState(s),e.last,reports.get(s.reportId))
+  }catch(error){
+    sessions.delete(s.id)
+    reports.delete(s.reportId)
+    const row=storage.previous(s.id)
+    if(row)restoreRow(row)
+    throw error
   }
+}
+function drop(id,e){
+  storage?.remove(id)
+  reports.delete(e.session.reportId)
+  sessions.delete(id)
+}
+function expire() {
+  for(const [id,e] of sessions) if(Date.now()-e.last>ttl && !e.busy) drop(id,e)
+}
+export function deleteSession(id){
+  const e=lookup(id)
+  if(e.busy)fail(409,'BUSY','正在处理，请稍后重试')
+  drop(id,e)
+  return {deleted:true}
 }
 setInterval(expire,60000).unref()
 
@@ -39,12 +71,15 @@ export async function create(body) {
     if(s.status==='interviewing') await turn(s,{revision:s.revision,action:'finish',turnId:'end',text:''})
   }
   sessions.set(s.id,{session:s,last:Date.now(),busy:false})
+  save(s)
   return s
 }
 function lookup(id){
   const e=sessions.get(id)
-  if(!e) fail(404,'SESSION','会话已过期，请重新开始')
+  if(e&&!e.busy&&Date.now()-e.last>ttl)drop(id,e)
+  if(!sessions.has(id)) fail(404,'SESSION','会话已过期，请重新开始')
   e.last=Date.now()
+  storage?.touch(id,e.last)
   return e
 }
 export const read=id=>lookup(id).session
@@ -64,6 +99,7 @@ export async function update(id,b) {
       reports.delete(s.reportId)
       delete s.reportId; s.status='review'
     }
+    save(s)
     return s
   } finally {if(!interrupted)e.busy=false}
 }
@@ -90,6 +126,7 @@ export async function generateWithModel(id,b){
     reports.delete(s.reportId)
     delete s.reportId
     s.status='review'
+    save(s)
   }
   if(!useModel)return generate(id,b)
   e.busy=true
@@ -145,10 +182,13 @@ function publish(s,recommendations,source,diagnosis){
   reports.set(rid,report)
   s.status='reported'
   s.reportId=rid
+  save(s)
   return report
 }
 export function getReport(id) {
+  expire()
   const r=reports.get(id)
+  if(r)for(const [sessionId,e] of sessions)if(e.session.reportId===id){lookup(sessionId);break}
   if(!r) fail(410,'EXPIRED','报告已过期，请重新确认画像')
   return r
 }
@@ -159,6 +199,7 @@ export function importOmni({rows,revoked,analysisConsent}){
   if(sessions.size>=500)fail(503,'LIMIT','会话已满')
   const s=nativeReview(rows,revoked===true,'千问原生语音')
   sessions.set(s.id,{session:s,last:Date.now(),busy:false})
+  save(s)
   return s
 }
 

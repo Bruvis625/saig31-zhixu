@@ -131,6 +131,15 @@ export function createSession({mode='live',caseId,cloudConsent=false,phoneLine=f
   return s;
 }
 
+// Preserve the cursor and replay protection without exposing them through the API.
+export function interviewState(s){
+  const {limit,asked,seen,localOnly,next}=sessions.get(s)
+  return {limit,asked:[...asked],seen:[...seen],localOnly,next}
+}
+export function resumeInterview(s,meta){
+  sessions.set(s,{...meta,asked:new Set(meta.asked),seen:new Map(meta.seen),busy:false})
+}
+
 export async function turn(s, body) {
   if (!body || typeof body !== 'object') fail('INVALID_TURN','请提交有效回答。');
   const {turnId,revision,action='answer',field} = body;

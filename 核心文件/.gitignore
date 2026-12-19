@@ -1,0 +1,14 @@
+.env*
+!.env.example
+node_modules/
+*.zip
+__pycache__/
+*.log
+
+.deepseek.dpapi
+.qwen.dpapi
+通话检测结果.json
+通话检测结果.tmp
+bluetooth/LocalApp/
+bluetooth/蓝牙通话检测结果.txt
+bluetooth/蓝牙断连排查.txt

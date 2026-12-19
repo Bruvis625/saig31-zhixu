@@ -1,5 +1,5 @@
 import {omniStatus,negotiate} from './llm/omni.js'
-import {importOmni} from './service.js'
+import {importOmni,deleteSession} from './service.js'
 import {line} from './line.js'
 import {pairing,closePair} from './pair.js'
 import http from 'node:http'
@@ -47,6 +47,10 @@ async function parse(req,audio) {
   fail(400,'BODY','请求格式无效')
 }
 export const server=http.createServer(async(req,res)=>{
+  if(process.env.SAIG_LOG==='1'){
+    const route=req.url.split('?')[0].replace(/\b[0-9a-f-]{32,36}\b/ig,'[id]')
+    if(route.startsWith('/api/'))res.once('finish',()=>console.log(new Date().toISOString(),req.method,route.replace(/[^a-z0-9_./[\]-]/ig,'_').slice(0,90),res.statusCode))
+  }
   res.setHeader('Cache-Control','no-store')
   res.setHeader('X-Content-Type-Options','nosniff')
   res.setHeader('Content-Security-Policy',"default-src 'self'; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'")
@@ -67,15 +71,19 @@ export const server=http.createServer(async(req,res)=>{
         if(bytes) return send(file==='guard.js'?Buffer.from(bytes.toString().replace('export {SAIGGuard};','')):bytes,type)
       }
     }
-    if(get && path==='/api/launcher')return send({app:'saig31-v9'})
+    if(get && path==='/api/launcher')return send({app:'saig31-v10'})
     if(get && path==='/api/omni')return send(omniStatus())
     if(get && path==='/api/health') {
       const pdfCheck=Promise.resolve().then(pdfAvailable).catch(()=>false)
       const voice=await Promise.resolve().then(voiceHealth).catch(()=>({asr:false,tts:false}))
-      return send({model:configured(),asr:!!voice.asr,asrStatus:voice.asrStatus,tts:!!voice.tts,ttsStatus:voice.ttsStatus,pdf:!!await pdfCheck})
+      return send({database:'sqlite',model:configured(),asr:!!voice.asr,asrStatus:voice.asrStatus,tts:!!voice.tts,ttsStatus:voice.ttsStatus,pdf:!!await pdfCheck})
     }
     const session=path.match(/^\/api\/sessions\/([\w-]+)(?:\/(turn|report))?$/)
     const report=path.match(/^\/api\/reports\/([\w-]+)(\.pdf)?$/)
+    if(req.method==='DELETE' && session && !session[2]){
+      if(req.headers.origin!==url)fail(403,'ORIGIN','请从本机诊断台操作')
+      return send(deleteSession(session[1]))
+    }
     if(get && session && !session[2]) return send(read(session[1]))
     if(get && report) {
       const r=getReport(report[1])
@@ -146,7 +154,7 @@ function openHome(){
   if(!launch)return
   try{writeFileSync(link,'[InternetShortcut]\r\nURL='+url+'/\r\n','ascii')}
   catch{console.warn('无法更新诊断主页快捷方式，请访问 '+url)}
-  if(process.env.SAIG_CHECK_ONLY!=='1')
+  if(process.env.SAIG_CHECK_ONLY!=='1'&&process.env.SAIG_NO_OPEN!=='1')
     spawn('explorer.exe',[url],{windowsHide:true,stdio:'ignore'}).on('error',()=>console.log('请打开诊断主页 '+url)).unref()
 }
 let retried=false
@@ -155,7 +163,7 @@ server.on('error',async err=>{
     retried=true
     try{
       const page=await fetch(url+'/api/launcher',{redirect:'error',signal:AbortSignal.timeout(1200)})
-      if(page.ok && (await page.json()).app==='saig31-v9'){
+      if(page.ok && (await page.json()).app==='saig31-v10'){
         console.log('诊断服务已在运行 '+url)
         openHome()
         return
@@ -173,6 +181,7 @@ server.once('listening',()=>{
   host='127.0.0.1:'+port
   url='http://'+host
   console.log('企业 AI 快速诊断  '+url)
+  if(process.env.SAIG_LOG==='1') console.log('SQLite 已连接  '+(process.env.SAIG_DB_PATH?'指定数据库':process.env.SAIG_CHECK_ONLY==='1'?'测试内存库':'database/runtime/diagnosis.sqlite'))
   if(process.env.SAIG_CHECK_ONLY==='1') process.stdin.once('end',()=>{closePair();server.close()}).resume()
   if(!process.env.SAIG_NO_WARM&&(!launch||process.env.SAIG_PREWARM==='1')) Promise.resolve().then(warmVoice).catch(()=>console.warn('语音未预热，文字访谈可用'))
   openHome()
