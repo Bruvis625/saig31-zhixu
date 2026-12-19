@@ -191,7 +191,7 @@ function review(){
   ${s.mode==='replay'?'<details><summary>查看虚构访谈记录</summary>'+s.messages.map(m=>'<p>'+(m.role==='user'?'企业 · ':'顾问 · ')+esc(m.content)+'</p>').join('')+'</details>':''}
   <div class="profile">${profile()}</div>
   <div class="reviewActions">
-    ${s.cloudConsent?'<label><input id="aiReport" type="checkbox" '+(s.omni||!s.realtime?'checked':'')+'> 同意将画像交给 '+(s.omni||!s.realtime?'DeepSeek 或本机配置的报告模型':'本次模型')+'生成报告，取消则用本机规则。</label>':'<span></span>'}
+    ${s.cloudConsent?'<label><input id="aiReport" type="checkbox" '+(s.omni||!s.realtime?'checked':'')+'> 同意将画像交给 '+(s.omni||!s.realtime?'DeepSeek 或本机配置的报告模型':'本次模型')+'生成报告，取消则用规则生成。</label>':'<span></span>'}
     <button id="confirm" class="primary" ${missing.length?'disabled':''}>确认生成报告 ${icon('arrow')}</button>
   </div></section>`);
 }
@@ -309,7 +309,7 @@ function turn(action,text='',field){
    performance.mark('modelReady');
    if(s.revoked){endVoice();byPhone=false;callPaused=true}
    $('#editor').close(); r=null;end=0;persist();render();
-   if(s.revoked){if(action==='revoke'||s.messages.at(-1).content.includes('已停止云端'))notify('已改用本机，已发送的内容无法收回。');return}
+   if(s.revoked){if(action==='revoke'||s.messages.at(-1).content.includes('已停止云端'))notify('已改用规则，已发送的内容无法收回。');return}
    if(restart&&s.status==='interviewing')beginVoice();
    if(!s.omni&&!byPhone&&!muted&&action!=='edit'&&s.status==='interviewing')play();
  });
@@ -349,6 +349,7 @@ function cancelAudio(){
  voice('');
 }
 async function play(){
+ if(document.documentElement.dataset.hosted)return;
  if(aborter||audio||rec)return cancelAudio();
  cancelAudio();const n=serial;
  const controller=aborter=new AbortController(),timeout=setTimeout(()=>controller.abort(),4000);
