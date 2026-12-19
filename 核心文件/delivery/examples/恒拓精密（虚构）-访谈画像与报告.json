@@ -1,0 +1,567 @@
+{
+  "fictional": true,
+  "interview": [
+    {
+      "role": "assistant",
+      "content": "您好，我是知序，企业 AI 诊断顾问。您公司主要做什么业务？",
+      "field": "business"
+    },
+    {
+      "role": "user",
+      "turnId": "813a013f-fae1-48aa-a2e4-095d774c3723",
+      "field": "business",
+      "content": "恒拓精密(虚构)主营精密零件加工。"
+    },
+    {
+      "role": "assistant",
+      "content": "这项业务的规模有多大？",
+      "field": "size"
+    },
+    {
+      "role": "user",
+      "turnId": "356c9ae0-c4f9-40c2-b8bf-da4fc4d69bde",
+      "field": "size",
+      "content": "全厂 60 人。"
+    },
+    {
+      "role": "assistant",
+      "content": "哪个环节最让团队头疼？",
+      "field": "pain"
+    },
+    {
+      "role": "user",
+      "turnId": "24f6f429-6a46-4cb3-8ab8-eb9e0a78b23a",
+      "field": "pain",
+      "content": "询价单常缺公差或材料牌号。想知道 AI 怎样读懂客户的自由描述。"
+    },
+    {
+      "role": "assistant",
+      "content": "这个环节目前是怎么处理的？",
+      "field": "process"
+    },
+    {
+      "role": "user",
+      "turnId": "4d2b771e-a566-4155-a299-4ac124a45762",
+      "field": "process",
+      "content": "销售收单后转给工程师核对规格,再由销售报价。"
+    },
+    {
+      "role": "assistant",
+      "content": "手头有哪些可以用于试点的资料？",
+      "field": "data"
+    },
+    {
+      "role": "user",
+      "turnId": "722626ef-effc-457b-a8ed-f13cf443277c",
+      "field": "data",
+      "content": "有规格表、维修记录和工艺版本清单,现用表格校验。"
+    },
+    {
+      "role": "assistant",
+      "content": "资料使用或系统接入有什么限制？",
+      "field": "limits"
+    },
+    {
+      "role": "user",
+      "turnId": "c11a8c80-9dd9-4cb4-80b8-b07eb5c4803b",
+      "field": "limits",
+      "content": "图纸禁止出域,内网只用脱敏规格,不能自动定价。"
+    },
+    {
+      "role": "assistant",
+      "content": "您最想先让 AI 帮忙做哪一步？",
+      "field": "goal"
+    },
+    {
+      "role": "user",
+      "turnId": "ee67bd55-4288-4c36-9879-ed34df84cd93",
+      "field": "goal",
+      "content": "希望销售先用 AI 读询价原文并圈出规格缺项。"
+    },
+    {
+      "role": "assistant",
+      "content": "试点结果由谁审核？",
+      "field": "approver"
+    },
+    {
+      "role": "user",
+      "turnId": "1ca750aa-d5a5-4024-b0b1-5887986d78d2",
+      "field": "approver",
+      "content": "由工艺工程师核准。"
+    },
+    {
+      "role": "assistant",
+      "content": "试点预算大约是多少？",
+      "field": "budget"
+    },
+    {
+      "role": "user",
+      "turnId": "8d3634fa-6c23-431d-9658-9af2319d51e2",
+      "field": "budget",
+      "content": "预算正在审批。"
+    },
+    {
+      "role": "assistant",
+      "content": "希望什么时候上线试用？",
+      "field": "deadline"
+    },
+    {
+      "role": "user",
+      "turnId": "a80b3ecc-e74e-4b36-b0a2-7a5dba77bae0",
+      "field": "deadline",
+      "content": "跳过，待确认"
+    },
+    {
+      "role": "assistant",
+      "content": "请核对企业画像。未提供的信息会标为待确认。"
+    }
+  ],
+  "profile": {
+    "business": {
+      "value": "恒拓精密(虚构)主营精密零件加工",
+      "state": "known",
+      "sourceTurnIds": [
+        "813a013f-fae1-48aa-a2e4-095d774c3723"
+      ]
+    },
+    "size": {
+      "value": "全厂 60 人",
+      "state": "known",
+      "sourceTurnIds": [
+        "356c9ae0-c4f9-40c2-b8bf-da4fc4d69bde"
+      ]
+    },
+    "pain": {
+      "value": "询价单常缺公差或材料牌号，想知道 AI 怎样读懂客户的自由描述",
+      "state": "known",
+      "sourceTurnIds": [
+        "24f6f429-6a46-4cb3-8ab8-eb9e0a78b23a"
+      ]
+    },
+    "process": {
+      "value": "销售收单后转给工程师核对规格",
+      "state": "known",
+      "sourceTurnIds": [
+        "4d2b771e-a566-4155-a299-4ac124a45762"
+      ]
+    },
+    "data": {
+      "value": "有规格表、维修记录和工艺版本清单，现用表格校验",
+      "state": "known",
+      "sourceTurnIds": [
+        "722626ef-effc-457b-a8ed-f13cf443277c"
+      ]
+    },
+    "limits": {
+      "value": "图纸禁止出域，内网只用脱敏规格，不能自动定价",
+      "state": "known",
+      "sourceTurnIds": [
+        "c11a8c80-9dd9-4cb4-80b8-b07eb5c4803b"
+      ]
+    },
+    "goal": {
+      "value": "希望销售先用 AI 读询价原文并圈出规格缺项",
+      "state": "known",
+      "sourceTurnIds": [
+        "ee67bd55-4288-4c36-9879-ed34df84cd93"
+      ]
+    },
+    "approver": {
+      "value": "工艺工程师",
+      "state": "known",
+      "sourceTurnIds": [
+        "1ca750aa-d5a5-4024-b0b1-5887986d78d2"
+      ]
+    },
+    "budget": {
+      "value": "",
+      "state": "unknown",
+      "sourceTurnIds": []
+    },
+    "deadline": {
+      "value": "",
+      "state": "unknown",
+      "sourceTurnIds": []
+    }
+  },
+  "report": {
+    "id": "0d683ae5-8cad-4395-aa15-15d27d6509be",
+    "firstUse": "销售只在获准的内网 AI 工具中试填脱敏规格表，不传图纸。表格能查空格，AI 负责从客户来信中找出规格原文。工程师逐字段比对原单，出现臆填就退回人工。",
+    "revision": 10,
+    "company": "恒拓精密",
+    "fictional": true,
+    "profile": {
+      "business": {
+        "value": "恒拓精密(虚构)主营精密零件加工",
+        "state": "known",
+        "sourceTurnIds": [
+          "813a013f-fae1-48aa-a2e4-095d774c3723"
+        ]
+      },
+      "size": {
+        "value": "全厂 60 人",
+        "state": "known",
+        "sourceTurnIds": [
+          "356c9ae0-c4f9-40c2-b8bf-da4fc4d69bde"
+        ]
+      },
+      "pain": {
+        "value": "询价单常缺公差或材料牌号，想知道 AI 怎样读懂客户的自由描述",
+        "state": "known",
+        "sourceTurnIds": [
+          "24f6f429-6a46-4cb3-8ab8-eb9e0a78b23a"
+        ]
+      },
+      "process": {
+        "value": "销售收单后转给工程师核对规格",
+        "state": "known",
+        "sourceTurnIds": [
+          "4d2b771e-a566-4155-a299-4ac124a45762"
+        ]
+      },
+      "data": {
+        "value": "有规格表、维修记录和工艺版本清单，现用表格校验",
+        "state": "known",
+        "sourceTurnIds": [
+          "722626ef-effc-457b-a8ed-f13cf443277c"
+        ]
+      },
+      "limits": {
+        "value": "图纸禁止出域，内网只用脱敏规格，不能自动定价",
+        "state": "known",
+        "sourceTurnIds": [
+          "c11a8c80-9dd9-4cb4-80b8-b07eb5c4803b"
+        ]
+      },
+      "goal": {
+        "value": "希望销售先用 AI 读询价原文并圈出规格缺项",
+        "state": "known",
+        "sourceTurnIds": [
+          "ee67bd55-4288-4c36-9879-ed34df84cd93"
+        ]
+      },
+      "approver": {
+        "value": "工艺工程师",
+        "state": "known",
+        "sourceTurnIds": [
+          "1ca750aa-d5a5-4024-b0b1-5887986d78d2"
+        ]
+      },
+      "budget": {
+        "value": "",
+        "state": "unknown",
+        "sourceTurnIds": []
+      },
+      "deadline": {
+        "value": "",
+        "state": "unknown",
+        "sourceTurnIds": []
+      }
+    },
+    "summary": "恒拓精密(虚构)主营精密零件加工，全厂 60 人。询价单常缺公差或材料牌号，想知道 AI 怎样读懂客户的自由描述。目前，销售收单后转给工程师核对规格。有规格表、维修记录和工艺版本清单，现用表格校验。希望销售先用 AI 读询价原文并圈出规格缺项。",
+    "constraints": [
+      "图纸禁止出域，内网只用脱敏规格，不能自动定价",
+      "审批人为工艺工程师"
+    ],
+    "unknowns": [
+      "试点预算",
+      "上线节点"
+    ],
+    "recommendations": [
+      {
+        "code": "rfq",
+        "title": "脱敏规格询价预审",
+        "inputs": "人工脱敏的规格表，如铝件 20 件，公差空白",
+        "steps": [
+          "在内网读取白名单字段",
+          "按零件类别检查必填规格",
+          "列出缺项与澄清稿"
+        ],
+        "outputExample": "R01｜材料 304｜外径 25 mm｜公差待核，依据“照旧”。追问“本单公差范围是多少？”",
+        "owner": "工艺工程师",
+        "review": "工程师核准后人工回复，不自动定价。执行前核对审批权限",
+        "exceptions": "发现图纸附件或客户标识时拒绝导入",
+        "dependencies": "脱敏规格模板、必填字段表和内网环境待核实。限内网离线处理，仅导入经批准的脱敏样本，原件留在域内。",
+        "acceptance": "缺公差的样单只输出补充清单，不含价格，附图样单被拦截",
+        "rankReason": "对应当前痛点，只核查必要规格，原图无需接入，工程师保留定价权。",
+        "sourceTurnIds": [
+          "813a013f-fae1-48aa-a2e4-095d774c3723",
+          "24f6f429-6a46-4cb3-8ab8-eb9e0a78b23a",
+          "ee67bd55-4288-4c36-9879-ed34df84cd93",
+          "722626ef-effc-457b-a8ed-f13cf443277c",
+          "4d2b771e-a566-4155-a299-4ac124a45762",
+          "c11a8c80-9dd9-4cb4-80b8-b07eb5c4803b",
+          "1ca750aa-d5a5-4024-b0b1-5887986d78d2",
+          "356c9ae0-c4f9-40c2-b8bf-da4fc4d69bde"
+        ],
+        "quote": {
+          "tasks": [
+            {
+              "name": "需求梳理",
+              "scope": "确认规格与保密边界",
+              "days": [
+                2,
+                3
+              ]
+            },
+            {
+              "name": "数据接入",
+              "scope": "导入脱敏规格",
+              "days": [
+                2,
+                4
+              ]
+            },
+            {
+              "name": "规则配置",
+              "scope": "单位换算与必填项核对",
+              "days": [
+                3,
+                5
+              ]
+            },
+            {
+              "name": "审核界面",
+              "scope": "工程师核准",
+              "days": [
+                2,
+                3
+              ]
+            },
+            {
+              "name": "测试培训",
+              "scope": "验证缺件与权限",
+              "days": [
+                2,
+                4
+              ]
+            }
+          ],
+          "days": [
+            11,
+            19
+          ],
+          "rate": [
+            1200,
+            1600
+          ],
+          "fee": [
+            13200,
+            30400
+          ],
+          "waitDays": 2,
+          "duration": [
+            13,
+            21
+          ],
+          "exclusions": [
+            "模型调用、算力、商业许可和第三方接口费用待询价",
+            "历史资料大规模清洗及持续运维另估"
+          ]
+        },
+        "practice": {
+          "skill": "从询价原文提取规格",
+          "sample": "R01“做 20 件，材料 304，外径 25 mm，公差照旧”。必填材料、外径、公差。",
+          "prompt": "把原文转为规格表，每项附原句。相对说法不换算成数值，缺项只拟追问，不定价。",
+          "tool": "仅在企业内网获准的 AI 工具中"
+        }
+      },
+      {
+        "code": "repair",
+        "title": "维修记录检索",
+        "inputs": "脱敏维修台账，如机台 M2 主轴异响",
+        "steps": [
+          "按机型与故障码建索引",
+          "筛选同型设备已结案记录",
+          "列出原单号及处理摘要"
+        ],
+        "outputExample": "候选 WX-07｜M2 一致，“转动异响”与“旋转时有怪声”相近。原因待维修员确认。",
+        "owner": "工艺工程师",
+        "review": "工艺工程师确认结果后再交经办人处理，不自动执行。执行前核对审批权限",
+        "exceptions": "无同型记录时标记无匹配，不下发操作指令",
+        "dependencies": "已结案维修单、设备编号表待核实。限内网离线处理，仅导入经批准的脱敏样本，原件留在域内。",
+        "acceptance": "放入不同机型的同名故障，仅返回同型已结案原单",
+        "rankReason": "可从已提及的资料入手，可先按设备编号检索，需核对维修单完整性。",
+        "sourceTurnIds": [
+          "813a013f-fae1-48aa-a2e4-095d774c3723",
+          "24f6f429-6a46-4cb3-8ab8-eb9e0a78b23a",
+          "722626ef-effc-457b-a8ed-f13cf443277c",
+          "c11a8c80-9dd9-4cb4-80b8-b07eb5c4803b",
+          "1ca750aa-d5a5-4024-b0b1-5887986d78d2",
+          "356c9ae0-c4f9-40c2-b8bf-da4fc4d69bde"
+        ],
+        "quote": {
+          "tasks": [
+            {
+              "name": "需求梳理",
+              "scope": "统一设备编号",
+              "days": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "数据接入",
+              "scope": "清洗故障记录",
+              "days": [
+                2,
+                4
+              ]
+            },
+            {
+              "name": "规则配置",
+              "scope": "按机型与故障检索",
+              "days": [
+                2,
+                4
+              ]
+            },
+            {
+              "name": "审核界面",
+              "scope": "原工单回查",
+              "days": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "测试培训",
+              "scope": "复核跨型号误配",
+              "days": [
+                2,
+                3
+              ]
+            }
+          ],
+          "days": [
+            8,
+            15
+          ],
+          "rate": [
+            1200,
+            1600
+          ],
+          "fee": [
+            9600,
+            24000
+          ],
+          "waitDays": 2,
+          "duration": [
+            10,
+            17
+          ],
+          "exclusions": [
+            "模型调用、算力、商业许可和第三方接口费用待询价",
+            "历史资料大规模清洗及持续运维另估"
+          ]
+        },
+        "practice": {
+          "skill": "相似记录检索",
+          "sample": "WX-07“设备 M2 转动异响，检查轴承”；WX-09“设备 M3 漏油”。新记录“M2 旋转时有怪声”。",
+          "prompt": "按设备与症状查相近记录，引用原句并说明相似处。不要断言故障原因。",
+          "tool": "仅在企业内网获准的 AI 工具中"
+        }
+      },
+      {
+        "code": "process",
+        "title": "工艺版本核对",
+        "inputs": "脱敏工单与版本台账，如工单指定工艺卡 V2",
+        "steps": [
+          "按物料代号匹配台账",
+          "核对版本与生效日期",
+          "输出差异清单和核准栏"
+        ],
+        "outputExample": "G08｜“旧版 V2”与“V3 现行”不一致｜批次适用范围待工艺工程师确认。",
+        "owner": "工艺工程师",
+        "review": "工艺工程师确认结果后再交经办人处理，不自动执行。执行前核对审批权限",
+        "exceptions": "多个生效版本并存时交文控核对",
+        "dependencies": "工单字段映射、受控版本台账待核实。限内网离线处理，仅导入经批准的脱敏样本，原件留在域内。",
+        "acceptance": "输入过期版本工单，必须标出新旧版号且保留待核状态",
+        "rankReason": "可从已提及的资料入手，版本核对涉及放行风险，先补齐有效版清单。",
+        "sourceTurnIds": [
+          "813a013f-fae1-48aa-a2e4-095d774c3723",
+          "24f6f429-6a46-4cb3-8ab8-eb9e0a78b23a",
+          "722626ef-effc-457b-a8ed-f13cf443277c",
+          "c11a8c80-9dd9-4cb4-80b8-b07eb5c4803b",
+          "1ca750aa-d5a5-4024-b0b1-5887986d78d2",
+          "356c9ae0-c4f9-40c2-b8bf-da4fc4d69bde"
+        ],
+        "quote": {
+          "tasks": [
+            {
+              "name": "需求梳理",
+              "scope": "界定生效版本",
+              "days": [
+                2,
+                3
+              ]
+            },
+            {
+              "name": "数据接入",
+              "scope": "整理工艺索引",
+              "days": [
+                2,
+                4
+              ]
+            },
+            {
+              "name": "规则配置",
+              "scope": "版本与生效日期比对",
+              "days": [
+                3,
+                5
+              ]
+            },
+            {
+              "name": "审核界面",
+              "scope": "差异逐条确认",
+              "days": [
+                2,
+                4
+              ]
+            },
+            {
+              "name": "测试培训",
+              "scope": "复测旧版与冲突",
+              "days": [
+                2,
+                3
+              ]
+            }
+          ],
+          "days": [
+            11,
+            19
+          ],
+          "rate": [
+            1200,
+            1600
+          ],
+          "fee": [
+            13200,
+            30400
+          ],
+          "waitDays": 2,
+          "duration": [
+            13,
+            21
+          ],
+          "exclusions": [
+            "模型调用、算力、商业许可和第三方接口费用待询价",
+            "历史资料大规模清洗及持续运维另估"
+          ]
+        },
+        "practice": {
+          "skill": "变更说明对读",
+          "sample": "工单 G08 写“按旧版 V2”；版本表列 V3 现行，未列过渡批次。",
+          "prompt": "提取工单与版本表中的版号，摘出冲突原句，标注适用范围缺口，不替工艺人员选版。",
+          "tool": "仅在企业内网获准的 AI 工具中"
+        }
+      }
+    ],
+    "source": "本机规则匹配",
+    "modelRequested": false,
+    "pricingVersion": "SAIG-31 v1.1",
+    "pdfUrl": "/api/reports/0d683ae5-8cad-4395-aa15-15d27d6509be.pdf"
+  }
+}

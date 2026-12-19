@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>知序 · 手机通话</title>
+<link rel="stylesheet" href="/theme.css"><script defer src="/rtc.js"></script><script defer src="/pair.js"></script>
+<style>
+main{max-width:980px;margin:3vh auto;padding:0 24px}a{color:#264dbe;text-decoration:none}.layout{margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:18px}.layout>section{padding:24px}#scan{text-align:center;background:#162642;color:white;border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:440px}#scan p{color:#d3dffb}#scan img{width:250px;max-width:100%;border-radius:10px}#scan a{color:white;text-decoration:underline}#scan h2{margin:18px 0 6px}#scan button{background:white;color:#162642}small{color:#ff6939;font-weight:bold;letter-spacing:2px}h1{margin:22px 0 6px}p{color:#596880;line-height:1.8;margin:6px 0 12px}button{margin:4px}#ring{font-size:60px;color:#ff774b}#devices{display:block;margin-top:15px}#startPair{margin-left:0} [hidden]{display:none!important}@media(max-width:750px){.layout{grid-template-columns:1fr}main{margin:20px auto}}
+</style>
+<main>
+<a href="/">← 返回知序诊断台</a><h1>手机扫码通话</h1><p>手机负责听和说，电脑负责诊断。通话期间请保持此页打开。</p>
+<div class="layout">
+<section class="panel"><small>01　准备设备</small><h2>无线扫码或安卓数据线连接</h2>
+<p>无线扫码建议连接同一 Wi-Fi。请用手机系统浏览器扫码，允许麦克风权限。电脑无需开麦或开外放。手机挂断后仍可核对画像、下载报告。</p>
+<small>02　建立连接</small><h2>生成一次性二维码</h2>
+<p>无线扫码通过 Cloudflare 开启临时 HTTPS 页面并协助配对。语音、回答和 PDF 优先通过 WebRTC 直传，直连失败时通过临时网址加密中转。仅向本次受访者展示二维码。</p>
+<button id="startPair" class="primary">生成二维码</button><button id="usb">USB 连接</button><button id="preview">本机试用</button>
+<p>USB 连接无需公网。用数据线连接安卓手机，开启 USB 调试并仅授权自己的电脑，再点「USB 连接」扫码。用完后结束连接并关闭 USB 调试。</p><div id="devices">正在检查电脑语音服务…</div></section>
+<section id="scan"><div id="ring">◎</div><img id="qr" alt="手机通话二维码" hidden>
+<h2 id="status" role="status">等待生成</h2><p id="detail">每个二维码限一台手机使用，五分钟内有效。</p>
+<a id="url" target="_blank" rel="noopener noreferrer" hidden>打开本机试用页</a>
+<button id="close" hidden>结束连接</button></section>
+</div></main></html>

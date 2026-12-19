@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>企业 AI 顾问 · 知序</title><link rel="stylesheet" href="/theme.css"><link rel="stylesheet" href="/omni.css">
+<script src="/recordings.js" defer></script><script src="/guard.js" defer></script><script src="/omni.js" type="module"></script></head>
+<body>
+<header><div class="wrap"><a href="/" id="homeLink" aria-label="返回首页">‹ 返回首页</a><h1>企业 AI 顾问</h1><div class="clock"><span id="recordState" hidden></span><span id="clock">00:00</span></div></div></header>
+<main class="wrap">
+<section class="call">
+<div class="statusLine"><h2 id="state" role="status">准备接通</h2>
+<meter id="level" min="0" max="1" value="0" aria-label="麦克风音量"></meter><span id="count"></span></div>
+<p id="detail">从您公司的主营业务聊起。</p>
+<div id="history" aria-live="polite"></div><p id="partial"></p>
+<p id="reportHint" role="status" hidden></p>
+<button id="push" hidden class="primary" style="touch-action:none;user-select:none">按住说话</button>
+<button id="repeat" hidden>补说上一句</button>
+<button hidden id="unlock">开启顾问声音</button>
+<div id="setup">
+<p id="consent">点击开始即同意录制双方声音并保存在本浏览器，由百炼收音、转写和分析。生成报告会将画像交给配置的云端模型，按量计费。请先取得在场人员同意，勿透露隐私。</p>
+<button class="primary" id="connect" disabled>开始对话</button>
+</div>
+<div class="actions"><div id="controls" hidden><button id="pause">暂停</button><button id="revoke">结束通话</button></div>
+<button id="finish" class="primary" hidden>生成报告</button></div>
+<p id="guide" hidden>可说“核对画像”或“生成报告”</p>
+<p id="saveNotice" role="status" hidden></p><details id="options"><summary>通话设置</summary>
+<p id="engine">检查配置中…</p><p id="config"></p>
+<label class="inputDevice">麦克风<select id="mic"><option value="">系统默认</option></select></label>
+<label class="inputDevice">收音<select id="pickup"><option value="near">近讲 · 抑制远声</option><option value="strict">嘈杂 · 更靠近麦克风</option><option value="manual">按住说话</option><option value="soft">轻声 · 安静环境</option></select></label>
+<p id="pickupHint">请靠近麦克风。附近说话声较大时可选“按住说话”。</p>
+<button id="refresh">刷新配置</button>
+<div id="archive" hidden>
+<p>录音保存在本浏览器，可从首页回听、下载或删除。</p>
+<button id="record">开始录音</button>
+<button id="discard" hidden>删除本次录音</button><div id="clips"></div>
+</div>
+<p>说“停止录音”可继续通话。已上传的声音无法撤回，画像和报告闲置约四小时后清理。</p></details>
+</section><audio id="speaker" autoplay></audio></main></body></html>

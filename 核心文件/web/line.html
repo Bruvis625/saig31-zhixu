@@ -1,0 +1,13 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>知序 · 自动接听测试</title><link rel="stylesheet" href="/theme.css">
+<script defer src="/phone.js"></script><script defer src="/line.js"></script>
+<style>main{max-width:860px;margin:5vh auto;padding:20px}section{padding:28px;margin:18px 0}p{line-height:1.75}a{color:#254dbb}button{margin:14px 8px 0 0}label{display:block;margin:14px 0}#hint{color:#576681}#log{max-height:260px;overflow:auto}#log p{margin:6px 0}#panel{background:#182640;color:white;border-radius:18px}#panel a{color:#ffad87}h1{margin:18px 0}</style>
+<main><a href="/">← 诊断台</a><h1>自动接听测试</h1>
+<section class="panel"><h2>准备一部专用安卓手机</h2>
+<p>使用 USB 数据线，开启 USB 调试并授权电脑。保持手机解锁，让来电界面位于前台，断开耳机和蓝牙。打开电脑扬声器，将手机放在电脑麦克风旁。接听后程序会尝试点击手机通话界面的免提键，无法确认时请检查手机。</p>
+<p id="hint">等待设备检测</p>
+<label><input type="checkbox" id="agree"> 我确认这是测试专线，允许在两分钟内自动接听下一通来电（不限号码），并检测通话界面以尝试开启免提。</label>
+<label><input type="checkbox" id="cloud"> 来电人同意后允许云端处理脱敏文字</label>
+<button id="check">检查设备</button><button id="arm" class="primary" disabled>等待一通来电</button><button id="stop" disabled>停止接待</button>
+<p>停止接待会关闭电脑麦克风，电话由来电人或机主挂断。测试后请关闭 USB 调试。</p></section>
+<section id="panel"><h2 id="status">接听已关闭</h2><p id="detail">尚未开始监听</p><div id="log"></div><a hidden id="report" download>下载本次诊断 PDF</a></section></main></html>

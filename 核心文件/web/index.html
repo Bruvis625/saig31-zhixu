@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>知序 · 企业 AI 转型快速诊断</title>
+  <link rel="stylesheet" href="/theme.css">
+  <script src="/guard.js" defer></script>
+  <script src="/recordings.js" defer></script>
+  <script src="/app.js" defer></script>
+  <script src="/phone.js" defer></script>
+</head>
+<body>
+  <header><div class="wrap">
+    <button id="home" aria-label="返回首页"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><path fill="#ff6236" d="M0 9 18 0l18 9-18 9zm0 9 8-4 10 5 10-5 8 4-18 9z"/><path fill="currentColor" d="m0 27 8-4 10 5 10-5 8 4-18 9z"/></svg>知序</button>
+    <span class="brand">企业 AI 诊断台</span>
+    <div id="tools"></div>
+  </div></header>
+  <main class="wrap"></main>
+  <div id="notice" role="status" hidden></div>
+  <dialog id="editor">
+    <form id="editForm">
+      <h2 id="editTitle">修改画像</h2>
+      <label for="editText">请使用脱敏文字，留空表示待确认。</label>
+      <textarea id="editText" maxlength="1500" rows="5"></textarea>
+      <div class="row"><button type="button" id="cancelEdit">取消</button><button class="primary" id="saveEdit">保存修改</button></div>
+      <div role="alert" id="editError"></div>
+    </form>
+  </dialog>
+</body>
+</html>

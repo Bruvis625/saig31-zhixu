@@ -1,0 +1,566 @@
+{
+  "fictional": true,
+  "interview": [
+    {
+      "role": "assistant",
+      "content": "您好，我是知序，企业 AI 诊断顾问。您公司主要做什么业务？",
+      "field": "business"
+    },
+    {
+      "role": "user",
+      "turnId": "d333c42a-a4fe-4b88-bba8-3949329fa689",
+      "field": "business",
+      "content": "星禾餐饮(虚构)主营连锁快餐。"
+    },
+    {
+      "role": "assistant",
+      "content": "这项业务的规模有多大？",
+      "field": "size"
+    },
+    {
+      "role": "user",
+      "turnId": "54267316-c888-4e4f-b280-2792ab07e669",
+      "field": "size",
+      "content": "一共 8 家门店。"
+    },
+    {
+      "role": "assistant",
+      "content": "哪个环节最让团队头疼？",
+      "field": "pain"
+    },
+    {
+      "role": "user",
+      "turnId": "07879a1f-c934-4268-855e-1f06765e0384",
+      "field": "pain",
+      "content": "没用过 AI 的督导经常漏跟巡店整改,想知道督导能先从哪一步试起。"
+    },
+    {
+      "role": "assistant",
+      "content": "这个环节目前是怎么处理的？",
+      "field": "process"
+    },
+    {
+      "role": "user",
+      "turnId": "19361c38-11b0-4949-af23-4abe0594cc15",
+      "field": "process",
+      "content": "督导手工整理问题交由区域经理确认后派单。"
+    },
+    {
+      "role": "assistant",
+      "content": "手头有哪些可以用于试点的资料？",
+      "field": "data"
+    },
+    {
+      "role": "user",
+      "turnId": "7d8dcf4d-fa44-48a5-b1a4-30b48cf6b752",
+      "field": "data",
+      "content": "有分店 Excel 巡店表、匿名点评和闭店手册。"
+    },
+    {
+      "role": "assistant",
+      "content": "资料使用或系统接入有什么限制？",
+      "field": "limits"
+    },
+    {
+      "role": "user",
+      "turnId": "aaf81c2c-86bb-44b6-9cb8-2489e9db450b",
+      "field": "limits",
+      "content": "门店系统可以通过接口读取。"
+    },
+    {
+      "role": "assistant",
+      "content": "您最想先让 AI 帮忙做哪一步？",
+      "field": "goal"
+    },
+    {
+      "role": "user",
+      "turnId": "6b71357c-e8f4-486b-aa86-d7f87fa953bc",
+      "field": "goal",
+      "content": "先试用 AI 把巡店口述整理成表,对照原记录查漏项,再由人确认整改人和复核状态。"
+    },
+    {
+      "role": "assistant",
+      "content": "试点预算大约是多少？",
+      "field": "budget"
+    },
+    {
+      "role": "user",
+      "turnId": "af668d29-0240-47a0-bd85-e88771b8a8c6",
+      "field": "budget",
+      "content": "跳过，待确认"
+    },
+    {
+      "role": "assistant",
+      "content": "希望什么时候上线试用？",
+      "field": "deadline"
+    },
+    {
+      "role": "user",
+      "turnId": "0c016e49-2618-4cb3-abc3-07798fddbb33",
+      "field": "deadline",
+      "content": "下个月先在两家店试用。"
+    },
+    {
+      "role": "assistant",
+      "content": "请核对企业画像。未提供的信息会标为待确认。"
+    },
+    {
+      "role": "user",
+      "turnId": "8aeb9651-7a29-406d-8ab0-c5f94785d2be",
+      "field": "limits",
+      "content": "修改接入限制：只能导入 Excel 且没有系统接口,缺图不能直接结案。"
+    }
+  ],
+  "profile": {
+    "business": {
+      "value": "星禾餐饮(虚构)主营连锁快餐",
+      "state": "known",
+      "sourceTurnIds": [
+        "d333c42a-a4fe-4b88-bba8-3949329fa689"
+      ]
+    },
+    "size": {
+      "value": "一共 8 家门店",
+      "state": "known",
+      "sourceTurnIds": [
+        "54267316-c888-4e4f-b280-2792ab07e669"
+      ]
+    },
+    "pain": {
+      "value": "没用过 AI 的督导经常漏跟巡店整改",
+      "state": "known",
+      "sourceTurnIds": [
+        "07879a1f-c934-4268-855e-1f06765e0384"
+      ]
+    },
+    "process": {
+      "value": "督导手工整理问题交由区域经理确认后派单",
+      "state": "known",
+      "sourceTurnIds": [
+        "19361c38-11b0-4949-af23-4abe0594cc15"
+      ]
+    },
+    "data": {
+      "value": "有分店 Excel 巡店表、匿名点评和闭店手册",
+      "state": "known",
+      "sourceTurnIds": [
+        "7d8dcf4d-fa44-48a5-b1a4-30b48cf6b752"
+      ]
+    },
+    "limits": {
+      "value": "只能导入 Excel 且没有系统接口,缺图不能直接结案。",
+      "state": "known",
+      "sourceTurnIds": [
+        "8aeb9651-7a29-406d-8ab0-c5f94785d2be"
+      ]
+    },
+    "goal": {
+      "value": "先试用 AI 把巡店口述整理成表",
+      "state": "known",
+      "sourceTurnIds": [
+        "6b71357c-e8f4-486b-aa86-d7f87fa953bc"
+      ]
+    },
+    "approver": {
+      "value": "区域经理",
+      "state": "known",
+      "sourceTurnIds": [
+        "19361c38-11b0-4949-af23-4abe0594cc15"
+      ]
+    },
+    "budget": {
+      "value": "",
+      "state": "unknown",
+      "sourceTurnIds": []
+    },
+    "deadline": {
+      "value": "下个月先在两家店试用",
+      "state": "known",
+      "sourceTurnIds": [
+        "0c016e49-2618-4cb3-abc3-07798fddbb33"
+      ]
+    }
+  },
+  "report": {
+    "id": "7226c987-89bb-4efe-b2b6-4a6b3f055d83",
+    "firstUse": "督导先在获准的 AI 对话工具里试一条虚构巡店记录。用表格筛缺图，用 AI 读懂不同说法。区域经理对照原行查漏项，再决定是否批量导入。",
+    "revision": 10,
+    "company": "星禾餐饮",
+    "fictional": true,
+    "profile": {
+      "business": {
+        "value": "星禾餐饮(虚构)主营连锁快餐",
+        "state": "known",
+        "sourceTurnIds": [
+          "d333c42a-a4fe-4b88-bba8-3949329fa689"
+        ]
+      },
+      "size": {
+        "value": "一共 8 家门店",
+        "state": "known",
+        "sourceTurnIds": [
+          "54267316-c888-4e4f-b280-2792ab07e669"
+        ]
+      },
+      "pain": {
+        "value": "没用过 AI 的督导经常漏跟巡店整改",
+        "state": "known",
+        "sourceTurnIds": [
+          "07879a1f-c934-4268-855e-1f06765e0384"
+        ]
+      },
+      "process": {
+        "value": "督导手工整理问题交由区域经理确认后派单",
+        "state": "known",
+        "sourceTurnIds": [
+          "19361c38-11b0-4949-af23-4abe0594cc15"
+        ]
+      },
+      "data": {
+        "value": "有分店 Excel 巡店表、匿名点评和闭店手册",
+        "state": "known",
+        "sourceTurnIds": [
+          "7d8dcf4d-fa44-48a5-b1a4-30b48cf6b752"
+        ]
+      },
+      "limits": {
+        "value": "只能导入 Excel 且没有系统接口,缺图不能直接结案。",
+        "state": "known",
+        "sourceTurnIds": [
+          "8aeb9651-7a29-406d-8ab0-c5f94785d2be"
+        ]
+      },
+      "goal": {
+        "value": "先试用 AI 把巡店口述整理成表",
+        "state": "known",
+        "sourceTurnIds": [
+          "6b71357c-e8f4-486b-aa86-d7f87fa953bc"
+        ]
+      },
+      "approver": {
+        "value": "区域经理",
+        "state": "known",
+        "sourceTurnIds": [
+          "19361c38-11b0-4949-af23-4abe0594cc15"
+        ]
+      },
+      "budget": {
+        "value": "",
+        "state": "unknown",
+        "sourceTurnIds": []
+      },
+      "deadline": {
+        "value": "下个月先在两家店试用",
+        "state": "known",
+        "sourceTurnIds": [
+          "0c016e49-2618-4cb3-abc3-07798fddbb33"
+        ]
+      }
+    },
+    "summary": "星禾餐饮(虚构)主营连锁快餐，一共 8 家门店。没用过 AI 的督导经常漏跟巡店整改。目前，督导手工整理问题交由区域经理确认后派单。有分店 Excel 巡店表、匿名点评和闭店手册。试点目标是先试用 AI 把巡店口述整理成表。",
+    "constraints": [
+      "只能导入 Excel 且没有系统接口，缺图不能直接结案",
+      "上线节点为下个月先在两家店试用"
+    ],
+    "unknowns": [
+      "试点预算"
+    ],
+    "recommendations": [
+      {
+        "code": "inspect",
+        "title": "巡店整改清单",
+        "inputs": "巡店表一行，如 A 店冷柜温度异常、无照片",
+        "steps": [
+          "按门店、日期与检查项去重",
+          "标记异常和缺失附件",
+          "生成待核清单，附原始行号"
+        ],
+        "outputExample": "A 店｜8、9 行疑似重复｜制冷异常｜第 8 行缺图，第 9 行待核｜整改人待核。",
+        "owner": "区域经理",
+        "review": "经理确认后由人工派单，店长回填处理结果。执行前核对审批权限",
+        "exceptions": "缺图标记待核，重复记录合并并保留行号",
+        "dependencies": "巡店表列名、异常标准及门店责任表待核实。本地导入 Excel，人工导出核对清单，不连接业务系统。",
+        "acceptance": "导入两行相同的缺图记录，只出现一条待核项，未经确认不派单",
+        "rankReason": "对应当前痛点，从一张巡店表就能核对漏项，派单权留给经理。",
+        "sourceTurnIds": [
+          "d333c42a-a4fe-4b88-bba8-3949329fa689",
+          "07879a1f-c934-4268-855e-1f06765e0384",
+          "6b71357c-e8f4-486b-aa86-d7f87fa953bc",
+          "7d8dcf4d-fa44-48a5-b1a4-30b48cf6b752",
+          "19361c38-11b0-4949-af23-4abe0594cc15",
+          "8aeb9651-7a29-406d-8ab0-c5f94785d2be",
+          "0c016e49-2618-4cb3-abc3-07798fddbb33",
+          "54267316-c888-4e4f-b280-2792ab07e669"
+        ],
+        "quote": {
+          "tasks": [
+            {
+              "name": "需求梳理",
+              "scope": "约定整改字段",
+              "days": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "数据接入",
+              "scope": "导入巡店表",
+              "days": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "规则配置",
+              "scope": "缺项校验与责任分配",
+              "days": [
+                2,
+                3
+              ]
+            },
+            {
+              "name": "审核界面",
+              "scope": "经理确认清单",
+              "days": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "测试培训",
+              "scope": "复演缺图与派单",
+              "days": [
+                1,
+                2
+              ]
+            }
+          ],
+          "days": [
+            6,
+            11
+          ],
+          "rate": [
+            1200,
+            1600
+          ],
+          "fee": [
+            7200,
+            17600
+          ],
+          "waitDays": 2,
+          "duration": [
+            8,
+            13
+          ],
+          "exclusions": [
+            "模型调用、算力、商业许可和第三方接口费用待询价",
+            "历史资料大规模清洗及持续运维另估"
+          ]
+        },
+        "practice": {
+          "skill": "口述转表格",
+          "sample": "A 店第 8 行“冷柜不凉，没拍照”，第 9 行“同一冷柜制冷差”，两行都未填整改人。",
+          "prompt": "将同一设备的相近描述标为疑似重复。列出门店、行号、异常、缺图情况和整改人，缺项写待核。",
+          "tool": "在企业获准的 AI 对话工具中"
+        }
+      },
+      {
+        "code": "review",
+        "title": "差评回复草拟",
+        "inputs": "脱敏评价，如“等餐太久，催了两次”",
+        "steps": [
+          "识别等餐、菜品等问题",
+          "匹配已审核的处理口径",
+          "拟写回复并列出需核查事实"
+        ],
+        "outputExample": "【原话】中午等餐太久，没人解释。【类别】等餐体验。【待审草稿】很抱歉让您久等了，方便告知用餐时段吗？",
+        "owner": "区域经理",
+        "review": "区域经理确认结果后再交经办人处理，不自动执行。执行前核对审批权限",
+        "exceptions": "涉及食安或赔付时停止拟稿并升级经理",
+        "dependencies": "匿名评价样本、回复规范和升级名单待核实。本地导入 Excel，人工导出核对清单，不连接业务系统。",
+        "acceptance": "输入疑似食安投诉，仅生成升级提示，无公开回复",
+        "rankReason": "可从已提及的资料入手，可以先验证单条回复，需另备脱敏评价与处理口径。",
+        "sourceTurnIds": [
+          "d333c42a-a4fe-4b88-bba8-3949329fa689",
+          "07879a1f-c934-4268-855e-1f06765e0384",
+          "7d8dcf4d-fa44-48a5-b1a4-30b48cf6b752",
+          "8aeb9651-7a29-406d-8ab0-c5f94785d2be",
+          "19361c38-11b0-4949-af23-4abe0594cc15",
+          "0c016e49-2618-4cb3-abc3-07798fddbb33",
+          "54267316-c888-4e4f-b280-2792ab07e669"
+        ],
+        "quote": {
+          "tasks": [
+            {
+              "name": "需求梳理",
+              "scope": "划分投诉类型",
+              "days": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "数据接入",
+              "scope": "导入脱敏评论",
+              "days": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "规则配置",
+              "scope": "分级与回复模板",
+              "days": [
+                2,
+                4
+              ]
+            },
+            {
+              "name": "审核界面",
+              "scope": "逐条审稿",
+              "days": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "测试培训",
+              "scope": "复演敏感投诉",
+              "days": [
+                2,
+                3
+              ]
+            }
+          ],
+          "days": [
+            7,
+            13
+          ],
+          "rate": [
+            1200,
+            1600
+          ],
+          "fee": [
+            8400,
+            20800
+          ],
+          "waitDays": 2,
+          "duration": [
+            9,
+            15
+          ],
+          "exclusions": [
+            "模型调用、算力、商业许可和第三方接口费用待询价",
+            "历史资料大规模清洗及持续运维另估"
+          ]
+        },
+        "practice": {
+          "skill": "反馈分类与起草",
+          "sample": "匿名点评“中午等餐太久，没人解释”。",
+          "prompt": "分三行填写【原话】【类别】【待审草稿】。草稿只道歉并询问时段，不承诺后续行动。涉及食安或赔付时，草稿只填“转人工”。",
+          "tool": "在企业获准的 AI 对话工具中"
+        }
+      },
+      {
+        "code": "sop",
+        "title": "门店 SOP 问答",
+        "inputs": "已批准的门店手册及提问，如“闭店如何断电？”",
+        "steps": [
+          "按章节索引有效手册",
+          "检索对应条款",
+          "摘录原文，附版本和页码"
+        ],
+        "outputExample": "值班员检查，见 V2 第 4 页。签字时间无依据，交店长核对。",
+        "owner": "区域经理",
+        "review": "区域经理确认结果后再交经办人处理，不自动执行。执行前核对审批权限",
+        "exceptions": "条款缺失或版本冲突时转主管，不猜操作步骤",
+        "dependencies": "已审批的现行手册与版本台账待核实。本地导入 Excel，人工导出核对清单，不连接业务系统。",
+        "acceptance": "同时放入新旧版本，核对引用只来自有效版本且页码可查",
+        "rankReason": "建议先核实适用性，先整理有效版本，再让店员核验答案出处。",
+        "sourceTurnIds": [
+          "d333c42a-a4fe-4b88-bba8-3949329fa689",
+          "07879a1f-c934-4268-855e-1f06765e0384",
+          "8aeb9651-7a29-406d-8ab0-c5f94785d2be",
+          "19361c38-11b0-4949-af23-4abe0594cc15",
+          "0c016e49-2618-4cb3-abc3-07798fddbb33",
+          "54267316-c888-4e4f-b280-2792ab07e669"
+        ],
+        "quote": {
+          "tasks": [
+            {
+              "name": "需求梳理",
+              "scope": "界定问答范围",
+              "days": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "数据接入",
+              "scope": "整理制度与版本",
+              "days": [
+                2,
+                4
+              ]
+            },
+            {
+              "name": "规则配置",
+              "scope": "检索、引用与拒答",
+              "days": [
+                2,
+                4
+              ]
+            },
+            {
+              "name": "审核界面",
+              "scope": "原文对照",
+              "days": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "测试培训",
+              "scope": "检查过期条款",
+              "days": [
+                2,
+                3
+              ]
+            }
+          ],
+          "days": [
+            8,
+            15
+          ],
+          "rate": [
+            1200,
+            1600
+          ],
+          "fee": [
+            9600,
+            24000
+          ],
+          "waitDays": 2,
+          "duration": [
+            10,
+            17
+          ],
+          "exclusions": [
+            "模型调用、算力、商业许可和第三方接口费用待询价",
+            "历史资料大规模清洗及持续运维另估"
+          ]
+        },
+        "practice": {
+          "skill": "带出处的手册问答",
+          "sample": "闭店规范 V2 第 4 页“闭店前由值班员检查电源”。问题“谁检查？何时签字？”",
+          "prompt": "只根据给出的手册逐问回答，注明版本和页码。没写的事项标为无依据。",
+          "tool": "在企业获准的 AI 对话工具中"
+        }
+      }
+    ],
+    "source": "本机规则匹配",
+    "modelRequested": false,
+    "pricingVersion": "SAIG-31 v1.1",
+    "pdfUrl": "/api/reports/7226c987-89bb-4efe-b2b6-4a6b3f055d83.pdf"
+  }
+}

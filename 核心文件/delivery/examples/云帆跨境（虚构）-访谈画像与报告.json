@@ -1,0 +1,552 @@
+{
+  "fictional": true,
+  "interview": [
+    {
+      "role": "assistant",
+      "content": "您好，我是知序，企业 AI 诊断顾问。您公司主要做什么业务？",
+      "field": "business"
+    },
+    {
+      "role": "user",
+      "turnId": "de7fd677-8e7c-4c64-af55-b319b70df6f3",
+      "field": "business",
+      "content": "云帆跨境(虚构)主营家居用品跨境电商。"
+    },
+    {
+      "role": "assistant",
+      "content": "这项业务的规模有多大？",
+      "field": "size"
+    },
+    {
+      "role": "user",
+      "turnId": "3ece1d81-129c-4466-aa27-b99c9b1b05d0",
+      "field": "size",
+      "content": "团队 12 人。"
+    },
+    {
+      "role": "assistant",
+      "content": "哪个环节最让团队头疼？",
+      "field": "pain"
+    },
+    {
+      "role": "user",
+      "turnId": "df8d17a0-4528-4081-9903-c293f4078a5b",
+      "field": "pain",
+      "content": "客服用 AI 翻译英德邮件后仍经常把售后工单分错组。"
+    },
+    {
+      "role": "assistant",
+      "content": "这个环节目前是怎么处理的？",
+      "field": "process"
+    },
+    {
+      "role": "user",
+      "turnId": "8b9b0f14-45e2-4152-bf01-b0afaba64f6b",
+      "field": "process",
+      "content": "客服手动查物流后再转给相应小组处理。"
+    },
+    {
+      "role": "assistant",
+      "content": "手头有哪些可以用于试点的资料？",
+      "field": "data"
+    },
+    {
+      "role": "user",
+      "turnId": "165cdfd8-eaeb-4bfc-971d-ec243a2f20d2",
+      "field": "data",
+      "content": "能导出工单、商品说明和退货记录。"
+    },
+    {
+      "role": "assistant",
+      "content": "资料使用或系统接入有什么限制？",
+      "field": "limits"
+    },
+    {
+      "role": "user",
+      "turnId": "3d63fcc8-ea48-4bfc-afdf-50b8a43c72b1",
+      "field": "limits",
+      "content": "物流只读,退款必须主管审批,不能自动回复。"
+    },
+    {
+      "role": "assistant",
+      "content": "您最想先让 AI 帮忙做哪一步？",
+      "field": "goal"
+    },
+    {
+      "role": "user",
+      "turnId": "da1365b7-1c5d-4f7c-a7de-d4abd7d9a4f7",
+      "field": "goal",
+      "content": "想把翻译升级为有原文依据的 AI 分流建议,用已结工单核对语种、意图和转交小组。"
+    },
+    {
+      "role": "assistant",
+      "content": "试点预算大约是多少？",
+      "field": "budget"
+    },
+    {
+      "role": "user",
+      "turnId": "8edd37d4-0798-476d-809c-47c2c15f63d3",
+      "field": "budget",
+      "content": "跳过，待确认"
+    },
+    {
+      "role": "assistant",
+      "content": "希望什么时候上线试用？",
+      "field": "deadline"
+    },
+    {
+      "role": "user",
+      "turnId": "bf418e57-3cfa-440d-823b-cfbda2840fb9",
+      "field": "deadline",
+      "content": "希望在旺季前做完第一轮验证。"
+    },
+    {
+      "role": "assistant",
+      "content": "请核对企业画像。未提供的信息会标为待确认。"
+    }
+  ],
+  "profile": {
+    "business": {
+      "value": "云帆跨境(虚构)主营家居用品跨境电商",
+      "state": "known",
+      "sourceTurnIds": [
+        "de7fd677-8e7c-4c64-af55-b319b70df6f3"
+      ]
+    },
+    "size": {
+      "value": "团队 12 人",
+      "state": "known",
+      "sourceTurnIds": [
+        "3ece1d81-129c-4466-aa27-b99c9b1b05d0"
+      ]
+    },
+    "pain": {
+      "value": "客服用 AI 翻译英德邮件后仍经常把售后工单分错组",
+      "state": "known",
+      "sourceTurnIds": [
+        "df8d17a0-4528-4081-9903-c293f4078a5b"
+      ]
+    },
+    "process": {
+      "value": "客服手动查物流后再转给相应小组处理",
+      "state": "known",
+      "sourceTurnIds": [
+        "8b9b0f14-45e2-4152-bf01-b0afaba64f6b"
+      ]
+    },
+    "data": {
+      "value": "能导出工单、商品说明和退货记录",
+      "state": "known",
+      "sourceTurnIds": [
+        "165cdfd8-eaeb-4bfc-971d-ec243a2f20d2"
+      ]
+    },
+    "limits": {
+      "value": "物流只读，退款必须主管审批，不能自动回复",
+      "state": "known",
+      "sourceTurnIds": [
+        "3d63fcc8-ea48-4bfc-afdf-50b8a43c72b1"
+      ]
+    },
+    "goal": {
+      "value": "想把翻译升级为有原文依据的 AI 分流建议，用已结工单核对语种、意图和转交小组",
+      "state": "known",
+      "sourceTurnIds": [
+        "da1365b7-1c5d-4f7c-a7de-d4abd7d9a4f7"
+      ]
+    },
+    "approver": {
+      "value": "主管",
+      "state": "known",
+      "sourceTurnIds": [
+        "3d63fcc8-ea48-4bfc-afdf-50b8a43c72b1"
+      ]
+    },
+    "budget": {
+      "value": "",
+      "state": "unknown",
+      "sourceTurnIds": []
+    },
+    "deadline": {
+      "value": "",
+      "state": "unknown",
+      "sourceTurnIds": []
+    }
+  },
+  "report": {
+    "id": "9aeb8571-954f-4315-8f68-c30097056763",
+    "firstUse": "客服先用获准的多语种 AI 工具盲测已结工单，隐藏原分组。让 AI 圈出意图证据，按分组表核对建议。主管逐条复查错分，混合诉求留给人工。",
+    "revision": 9,
+    "company": "云帆跨境",
+    "fictional": true,
+    "profile": {
+      "business": {
+        "value": "云帆跨境(虚构)主营家居用品跨境电商",
+        "state": "known",
+        "sourceTurnIds": [
+          "de7fd677-8e7c-4c64-af55-b319b70df6f3"
+        ]
+      },
+      "size": {
+        "value": "团队 12 人",
+        "state": "known",
+        "sourceTurnIds": [
+          "3ece1d81-129c-4466-aa27-b99c9b1b05d0"
+        ]
+      },
+      "pain": {
+        "value": "客服用 AI 翻译英德邮件后仍经常把售后工单分错组",
+        "state": "known",
+        "sourceTurnIds": [
+          "df8d17a0-4528-4081-9903-c293f4078a5b"
+        ]
+      },
+      "process": {
+        "value": "客服手动查物流后再转给相应小组处理",
+        "state": "known",
+        "sourceTurnIds": [
+          "8b9b0f14-45e2-4152-bf01-b0afaba64f6b"
+        ]
+      },
+      "data": {
+        "value": "能导出工单、商品说明和退货记录",
+        "state": "known",
+        "sourceTurnIds": [
+          "165cdfd8-eaeb-4bfc-971d-ec243a2f20d2"
+        ]
+      },
+      "limits": {
+        "value": "物流只读，退款必须主管审批，不能自动回复",
+        "state": "known",
+        "sourceTurnIds": [
+          "3d63fcc8-ea48-4bfc-afdf-50b8a43c72b1"
+        ]
+      },
+      "goal": {
+        "value": "想把翻译升级为有原文依据的 AI 分流建议，用已结工单核对语种、意图和转交小组",
+        "state": "known",
+        "sourceTurnIds": [
+          "da1365b7-1c5d-4f7c-a7de-d4abd7d9a4f7"
+        ]
+      },
+      "approver": {
+        "value": "主管",
+        "state": "known",
+        "sourceTurnIds": [
+          "3d63fcc8-ea48-4bfc-afdf-50b8a43c72b1"
+        ]
+      },
+      "budget": {
+        "value": "",
+        "state": "unknown",
+        "sourceTurnIds": []
+      },
+      "deadline": {
+        "value": "",
+        "state": "unknown",
+        "sourceTurnIds": []
+      }
+    },
+    "summary": "云帆跨境(虚构)主营家居用品跨境电商，团队 12 人。客服用 AI 翻译英德邮件后仍经常把售后工单分错组。目前，客服手动查物流后再转给相应小组处理。能导出工单、商品说明和退货记录。想把翻译升级为有原文依据的 AI 分流建议，用已结工单核对语种、意图和转交小组。",
+    "constraints": [
+      "物流只读，退款必须主管审批，不能自动回复"
+    ],
+    "unknowns": [
+      "试点预算",
+      "上线节点"
+    ],
+    "recommendations": [
+      {
+        "code": "support",
+        "title": "售后工单分流",
+        "inputs": "脱敏工单与物流快照，如“Wo ist mein Paket?”",
+        "steps": [
+          "判断语种与诉求",
+          "按匿名订单号核对物流快照",
+          "生成队列建议与中文摘要"
+        ],
+        "outputExample": "德语｜“Wo ist mein Paket”是查件，“keine Erstattung”表示不要退款｜建议物流组。",
+        "owner": "主管",
+        "review": "主管确认结果后再交经办人处理，不自动执行。退款须经主管审批",
+        "exceptions": "单号缺失则要求补充，不推断物流状态",
+        "dependencies": "语种样本、队列规则与只读物流快照待核实。只读查询或导入授权快照，禁止写回业务系统。",
+        "acceptance": "分别输入英德查件单与退款单，核对查件分组、退款待批且无写入",
+        "rankReason": "对应当前痛点，先对照历史工单验证分流，查询物流无需写权限。",
+        "sourceTurnIds": [
+          "de7fd677-8e7c-4c64-af55-b319b70df6f3",
+          "df8d17a0-4528-4081-9903-c293f4078a5b",
+          "da1365b7-1c5d-4f7c-a7de-d4abd7d9a4f7",
+          "165cdfd8-eaeb-4bfc-971d-ec243a2f20d2",
+          "8b9b0f14-45e2-4152-bf01-b0afaba64f6b",
+          "3d63fcc8-ea48-4bfc-afdf-50b8a43c72b1",
+          "3ece1d81-129c-4466-aa27-b99c9b1b05d0"
+        ],
+        "quote": {
+          "tasks": [
+            {
+              "name": "需求梳理",
+              "scope": "定义双语工单类别",
+              "days": [
+                2,
+                3
+              ]
+            },
+            {
+              "name": "数据接入",
+              "scope": "导入工单和物流状态",
+              "days": [
+                2,
+                4
+              ]
+            },
+            {
+              "name": "规则配置",
+              "scope": "双语分流与升级规则",
+              "days": [
+                3,
+                5
+              ]
+            },
+            {
+              "name": "审核界面",
+              "scope": "主管审批队列",
+              "days": [
+                2,
+                3
+              ]
+            },
+            {
+              "name": "测试培训",
+              "scope": "双语核验和越权测试",
+              "days": [
+                2,
+                4
+              ]
+            }
+          ],
+          "days": [
+            11,
+            19
+          ],
+          "rate": [
+            1200,
+            1600
+          ],
+          "fee": [
+            13200,
+            30400
+          ],
+          "waitDays": 2,
+          "duration": [
+            13,
+            21
+          ],
+          "exclusions": [
+            "模型调用、算力、商业许可和第三方接口费用待询价",
+            "历史资料大规模清洗及持续运维另估"
+          ]
+        },
+        "practice": {
+          "skill": "跨语言意图识别",
+          "sample": "Wo ist mein Paket? Ich möchte keine Erstattung.",
+          "prompt": "查件归物流组，退款归售后组。只识别客户邮件的语种和意图，附原文，区分明确否定的事项。只建议分组，不发送。",
+          "tool": "在企业获准的 AI 对话工具中"
+        }
+      },
+      {
+        "code": "copy",
+        "title": "商品文案审校",
+        "inputs": "商品参数表与待审文案，如标称 250 ml，译文 500 ml",
+        "steps": [
+          "对齐商品编号和语种",
+          "核查容量、材质及限制词",
+          "圈出差异并草拟替换文本"
+        ],
+        "outputExample": "A1｜“300 ml”与规格 250 ml 冲突｜候选改稿“250 ml bottle”，待审。",
+        "owner": "主管",
+        "review": "主管确认结果后再交经办人处理，不自动执行。退款须经主管审批",
+        "exceptions": "缺少权威参数时只标待核，不擅自改写",
+        "dependencies": "商品主数据、术语表和平台用语规范待核实。只读查询或导入授权快照，禁止写回业务系统。",
+        "acceptance": "输入容量不一致的译文，逐字标出原值与建议值，无发布动作",
+        "rankReason": "对应当前痛点，可以对照单个商品的规格核查译文，发布由运营把关。",
+        "sourceTurnIds": [
+          "de7fd677-8e7c-4c64-af55-b319b70df6f3",
+          "df8d17a0-4528-4081-9903-c293f4078a5b",
+          "da1365b7-1c5d-4f7c-a7de-d4abd7d9a4f7",
+          "165cdfd8-eaeb-4bfc-971d-ec243a2f20d2",
+          "3d63fcc8-ea48-4bfc-afdf-50b8a43c72b1",
+          "3ece1d81-129c-4466-aa27-b99c9b1b05d0"
+        ],
+        "quote": {
+          "tasks": [
+            {
+              "name": "需求梳理",
+              "scope": "梳理品类规范",
+              "days": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "数据接入",
+              "scope": "导入属性与文案",
+              "days": [
+                1,
+                3
+              ]
+            },
+            {
+              "name": "规则配置",
+              "scope": "多语言属性核对",
+              "days": [
+                3,
+                5
+              ]
+            },
+            {
+              "name": "审核界面",
+              "scope": "标注疑点",
+              "days": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "测试培训",
+              "scope": "抽测单位和歧义",
+              "days": [
+                2,
+                4
+              ]
+            }
+          ],
+          "days": [
+            8,
+            16
+          ],
+          "rate": [
+            1200,
+            1600
+          ],
+          "fee": [
+            9600,
+            25600
+          ],
+          "waitDays": 2,
+          "duration": [
+            10,
+            18
+          ],
+          "exclusions": [
+            "模型调用、算力、商业许可和第三方接口费用待询价",
+            "历史资料大规模清洗及持续运维另估"
+          ]
+        },
+        "practice": {
+          "skill": "多语种事实核对",
+          "sample": "A1 规格表“容量 250 ml”，英文草稿“300 ml bottle”。",
+          "prompt": "逐项对照规格和文案，摘出冲突片段，给出待审改稿。没有规格依据的卖点不要补写。",
+          "tool": "在企业获准的 AI 对话工具中"
+        }
+      },
+      {
+        "code": "returns",
+        "title": "退货归因",
+        "inputs": "脱敏退货说明，如“too small”",
+        "steps": [
+          "按退货单号去重",
+          "匹配标准原因并保留原句",
+          "按商品汇总并列出争议项"
+        ],
+        "outputExample": "T6 尺寸偏小“too small”；T7 主观改变“changed my mind”；T8 待核“not sure”。",
+        "owner": "售后主管",
+        "review": "主管抽查标签并单独审批退款",
+        "exceptions": "理由含糊或矛盾时进入人工待核队列",
+        "dependencies": "脱敏退货记录、原因字典及商品编号待核实。只读查询或导入授权快照，禁止写回业务系统。",
+        "acceptance": "明确原因与空白原因各一单，后者保持待核，不触发退款",
+        "rankReason": "建议先核实适用性，先统一原因标签，再回看历史退货记录，避免误作退款决定。",
+        "sourceTurnIds": [
+          "de7fd677-8e7c-4c64-af55-b319b70df6f3",
+          "df8d17a0-4528-4081-9903-c293f4078a5b",
+          "3d63fcc8-ea48-4bfc-afdf-50b8a43c72b1",
+          "3ece1d81-129c-4466-aa27-b99c9b1b05d0"
+        ],
+        "quote": {
+          "tasks": [
+            {
+              "name": "需求梳理",
+              "scope": "约定退货原因",
+              "days": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "数据接入",
+              "scope": "关联订单与工单",
+              "days": [
+                2,
+                3
+              ]
+            },
+            {
+              "name": "规则配置",
+              "scope": "多原因分类与去重",
+              "days": [
+                2,
+                4
+              ]
+            },
+            {
+              "name": "审核界面",
+              "scope": "复核归类",
+              "days": [
+                1,
+                2
+              ]
+            },
+            {
+              "name": "测试培训",
+              "scope": "核对汇总与原单",
+              "days": [
+                2,
+                3
+              ]
+            }
+          ],
+          "days": [
+            8,
+            14
+          ],
+          "rate": [
+            1200,
+            1600
+          ],
+          "fee": [
+            9600,
+            22400
+          ],
+          "waitDays": 2,
+          "duration": [
+            10,
+            16
+          ],
+          "exclusions": [
+            "模型调用、算力、商业许可和第三方接口费用待询价",
+            "历史资料大规模清洗及持续运维另估"
+          ]
+        },
+        "practice": {
+          "skill": "退货原因归类",
+          "sample": "T6“too small”；T7“changed my mind”；T8“not sure”。",
+          "prompt": "按尺寸、主观改变、待核分类，逐单附原文证据。语义不明时不要猜测，不决定退款。",
+          "tool": "在企业获准的 AI 对话工具中"
+        }
+      }
+    ],
+    "source": "本机规则匹配",
+    "modelRequested": false,
+    "pricingVersion": "SAIG-31 v1.1",
+    "pdfUrl": "/api/reports/9aeb8571-954f-4315-8f68-c30097056763.pdf"
+  }
+}

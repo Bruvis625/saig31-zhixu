@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>知序 · 五分钟演示</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10192c;color:white;font-family:"Microsoft YaHei",sans-serif;display:grid;grid-template-rows:auto 1fr auto;height:100dvh}
+header,footer,nav{display:flex;gap:14px;align-items:center}header,footer{padding:15px 3vw}header{border-bottom:1px solid #33405b}header b{font-size:22px}header small{color:#cfdaef}time{font:600 26px monospace;margin-left:auto}
+button{background:#273753;border:none;padding:11px 16px;color:white;font:inherit;border-radius:8px;cursor:pointer}button:hover{background:#394e75}button:disabled{opacity:.5}#play{background:#fb6339;color:#10192c;font-weight:bold}
+main{min-height:0;display:flex;align-items:center;justify-content:center;padding:16px 3vw;position:relative}
+img{width:100%;height:100%;object-fit:contain}footer{border-top:1px solid #33405b;justify-content:space-between;min-height:120px}h2{font-size:clamp(16px,1.45vw,24px);margin:0 0 7px}p{line-height:1.65;color:#ced9ed;margin:0;max-width:64em}span{color:#ff916f}nav{flex-shrink:0}progress{position:absolute;width:100%;height:4px;top:0;accent-color:#ff6236}
+@media(max-width:750px){header,footer{flex-wrap:wrap;gap:7px}button{padding:8px 10px}header small{width:100%}footer{font-size:14px}header b{font-size:17px}nav{margin:auto}}
+</style>
+<header><b>知序</b><small>企业 AI 诊断台　/　虚构案例截图回放</small><time>05:00</time><button id="play">开始计时</button><button id="reset">重置</button></header>
+<main><progress max="300" value="0"></progress><img alt="演示画面"></main>
+<footer><section><h2></h2><p></p></section><nav><button id="prev">← 上一幕</button><button id="next">下一幕 →</button></nav></footer>
+<script>
+const scenes=[
+ [0,'01-业务访谈','介绍来电企业','星禾餐饮有八家门店。巡店时发现的问题常常没人跟进，老板想知道从哪里开始用 AI。'],
+ [30,'01-业务访谈','展示访谈和画像','逐轮说明业务、规模、痛点和流程。指出右侧经理确认派单来自第 4 条回答。现场系统可以随时打断播报、改用文字。'],
+ [105,'02-画像核对','纠正接入条件','门店核实后说明只能导入 Excel，缺图不能结案。检查这条更正，尚未核实的预算和上线节点留待确认。'],
+ [140,'03-试点建议','解释首推项目','从现有巡店表开始。两条相同的缺图记录应合并为一条待核项，保留来源，经理确认前不得派单。再介绍差评草拟和门店制度问答。'],
+ [200,'04-报价明细','按工作包复算','五项合计 6–11 人天。按虚构团队内部假设，6 × 1,200 至 11 × 1,600 元，加上 2 个确认日，预计 8–13 个工作日。'],
+ [245,'05-下载后打开','打开下载的报告','总览列出三项建议、价格和工期。第 2 至 4 页逐项说明工作包与验收方法，第 5 页可核对访谈依据。'],
+ [275,'05-下载后打开','切换到另外两份样例','打开预备好的恒拓精密与云帆跨境报告，说明图纸留在厂内、物流只读和退款由主管审批。']
+]
+const $=s=>document.querySelector(s)
+let i=0,base=0,since=null
+function show(){
+ const [t,file,title,note]=scenes[i]
+ $('img').src=file+'.png';$('img').alt=file
+ $('h2').textContent=(i+1)+' / 7　'+clock(t)+' – '+clock(scenes[i+1]?.[0]??300)+'　'+title
+ $('p').textContent=note
+ $('#prev').disabled=!i;$('#next').disabled=i===scenes.length-1
+}
+function clock(n){return [Math.floor(n/60),n%60].map(x=>String(x).padStart(2,'0')).join(':')}
+function elapsed(){return Math.min(300,base+(since===null?0:(performance.now()-since)/1000))}
+function tick(){
+ const t=elapsed()
+ if(since!==null){
+  const index=scenes.findLastIndex(s=>t>=s[0])
+  if(index!==i){i=index;show()}
+  if(t>=300){base=300;since=null}
+ }
+ $('time').textContent=clock(300-Math.floor(t));$('progress').value=t
+ $('#play').textContent=since!==null?'暂停':t===300?'重新计时':t?'继续':'开始计时'
+}
+$('#play').onclick=()=>{if(since===null){if(base===300)base=0;since=performance.now()}else{base=elapsed();since=null}tick()}
+function jump(n){if(n>=0&&n<scenes.length){i=n;base=scenes[i][0];since=null;show();tick()}}
+$('#prev').onclick=()=>jump(i-1);$('#next').onclick=()=>jump(i+1);$('#reset').onclick=()=>jump(0)
+document.onkeydown=e=>{if(e.key==='ArrowLeft')jump(i-1);if(e.key==='ArrowRight')jump(i+1)}
+show();tick();setInterval(tick,200)
+</script></html>

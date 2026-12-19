@@ -1,0 +1,12 @@
+{
+  "date":"2026-12-19",
+  "version":"saig31-v9",
+  "nativeVoice":{"localWebRTC":"passed","simulatedProvider":"passed","liveQwen":"unconfigured"},
+  "timingSource":"v8 DeepSeek + local voice fallback",
+  "evidence":"复测记录.md",
+  "passed":["Node 15 项","offline","realtime","handsfree","mobile --dynamic","line","call","mobile --voice","boundaries","roles --live","live_text --live","live_voice --live","demo","public_release"],
+  "liveTextPdfSeconds":12.031,
+  "coldAudioMs":[27075],
+  "warmAudio":{"count":5,"failed":0,"medianMs":2424,"maxMs":3277},
+  "hardwareVerified":false
+}

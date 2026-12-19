@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#eef6f2">
+  <meta name="referrer" content="no-referrer">
+  <title>知序 · AI 语音诊断</title>
+  <link rel="stylesheet" href="mobile.css">
+  <script src="rtc.js" defer></script>
+  <script src="mobile.js" defer></script>
+  <script src="phone.js" defer></script>
+</head>
+<body>
+  <header>
+    <strong><svg width="28" height="28" viewBox="0 0 36 36" aria-hidden="true"><path fill="#12856b" d="M0 9 18 0l18 9-18 9zm0 9 8-4 10 5 10-5 8 4-18 9z"/><path fill="currentColor" d="m0 27 8-4 10 5 10-5 8 4-18 9z"/></svg>知序</strong>
+    <span id="linkStatus" role="status">正在连接电脑…</span>
+  </header>
+  <div id="network" hidden><div id="networkHint"></div><button id="retryLink">重新连接</button></div>
+  <main id="screen"></main>
+  <div id="notice" role="alert" hidden></div>
+  <dialog id="editor" aria-labelledby="editLabel">
+    <form id="editForm">
+      <h2 id="editLabel">修改画像</h2>
+      <textarea id="editText" rows="5" maxlength="1500" aria-label="修改内容" placeholder="留空则标记为待确认"></textarea>
+      <p id="editError" role="alert"></p>
+      <div class="row"><button type="button" id="cancelEdit">取消</button><button type="submit" class="primary" id="saveEdit">保存修改</button></div>
+    </form>
+  </dialog>
+</body>
+</html>

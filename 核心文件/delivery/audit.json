@@ -1,0 +1,306 @@
+[
+  {
+    "company": "星禾餐饮",
+    "questions": 7,
+    "pricingVersion": "SAIG-31 v1.1",
+    "checks": [
+      {
+        "title": "巡店整改清单",
+        "days": [
+          6,
+          11
+        ],
+        "fee": [
+          7200,
+          17600
+        ],
+        "duration": [
+          8,
+          13
+        ],
+        "evidence": [
+          "sample-1",
+          "sample-3",
+          "sample-7",
+          "sample-5",
+          "sample-4",
+          "sample-6",
+          "sample-2"
+        ]
+      },
+      {
+        "title": "差评回复草拟",
+        "days": [
+          7,
+          13
+        ],
+        "fee": [
+          8400,
+          20800
+        ],
+        "duration": [
+          9,
+          15
+        ],
+        "evidence": [
+          "sample-1",
+          "sample-3",
+          "sample-6",
+          "sample-4",
+          "sample-2"
+        ]
+      },
+      {
+        "title": "门店 SOP 问答",
+        "days": [
+          8,
+          15
+        ],
+        "fee": [
+          9600,
+          24000
+        ],
+        "duration": [
+          10,
+          17
+        ],
+        "evidence": [
+          "sample-1",
+          "sample-3",
+          "sample-6",
+          "sample-4",
+          "sample-2"
+        ]
+      }
+    ],
+    "before": "巡店表列名、异常标准及门店责任表待核实。本地导入 Excel，人工导出核对清单，不连接业务系统。",
+    "after": "巡店表列名、异常标准及门店责任表待核实。只读查询或导入授权快照，禁止写回业务系统。"
+  },
+  {
+    "company": "恒拓精密",
+    "questions": 8,
+    "pricingVersion": "SAIG-31 v1.1",
+    "checks": [
+      {
+        "title": "脱敏规格询价预审",
+        "days": [
+          11,
+          19
+        ],
+        "fee": [
+          13200,
+          30400
+        ],
+        "duration": [
+          13,
+          21
+        ],
+        "evidence": [
+          "sample-1",
+          "sample-3",
+          "sample-7",
+          "sample-5",
+          "sample-4",
+          "sample-6",
+          "sample-8",
+          "sample-2"
+        ]
+      },
+      {
+        "title": "维修记录检索",
+        "days": [
+          8,
+          15
+        ],
+        "fee": [
+          9600,
+          24000
+        ],
+        "duration": [
+          10,
+          17
+        ],
+        "evidence": [
+          "sample-1",
+          "sample-3",
+          "sample-5",
+          "sample-6",
+          "sample-8",
+          "sample-2"
+        ]
+      },
+      {
+        "title": "工艺版本核对",
+        "days": [
+          11,
+          19
+        ],
+        "fee": [
+          13200,
+          30400
+        ],
+        "duration": [
+          13,
+          21
+        ],
+        "evidence": [
+          "sample-1",
+          "sample-3",
+          "sample-5",
+          "sample-6",
+          "sample-8",
+          "sample-2"
+        ]
+      }
+    ]
+  },
+  {
+    "company": "云帆跨境",
+    "questions": 7,
+    "pricingVersion": "SAIG-31 v1.1",
+    "checks": [
+      {
+        "title": "售后工单分流",
+        "days": [
+          11,
+          19
+        ],
+        "fee": [
+          13200,
+          30400
+        ],
+        "duration": [
+          13,
+          21
+        ],
+        "evidence": [
+          "sample-1",
+          "sample-3",
+          "sample-7",
+          "sample-5",
+          "sample-4",
+          "sample-6",
+          "sample-2"
+        ]
+      },
+      {
+        "title": "商品文案审校",
+        "days": [
+          8,
+          16
+        ],
+        "fee": [
+          9600,
+          25600
+        ],
+        "duration": [
+          10,
+          18
+        ],
+        "evidence": [
+          "sample-1",
+          "sample-3",
+          "sample-5",
+          "sample-6",
+          "sample-2"
+        ]
+      },
+      {
+        "title": "退货归因",
+        "days": [
+          8,
+          14
+        ],
+        "fee": [
+          9600,
+          22400
+        ],
+        "duration": [
+          10,
+          16
+        ],
+        "evidence": [
+          "sample-1",
+          "sample-3",
+          "sample-6",
+          "sample-2"
+        ]
+      }
+    ]
+  },
+  {
+    "company": "苔原园艺",
+    "questions": 7,
+    "pricingVersion": "SAIG-31 v1.1",
+    "checks": [
+      {
+        "title": "报修分流与补件",
+        "days": [
+          7,
+          13
+        ],
+        "fee": [
+          8400,
+          20800
+        ],
+        "duration": [
+          9,
+          15
+        ],
+        "evidence": [
+          "sample-1",
+          "sample-3",
+          "sample-7",
+          "sample-5",
+          "sample-6",
+          "sample-2"
+        ]
+      },
+      {
+        "title": "记录整理与核对",
+        "days": [
+          6,
+          11
+        ],
+        "fee": [
+          7200,
+          17600
+        ],
+        "duration": [
+          8,
+          13
+        ],
+        "evidence": [
+          "sample-1",
+          "sample-7",
+          "sample-5",
+          "sample-4",
+          "sample-6",
+          "sample-2"
+        ]
+      },
+      {
+        "title": "授权资料检索",
+        "days": [
+          8,
+          14
+        ],
+        "fee": [
+          9600,
+          22400
+        ],
+        "duration": [
+          10,
+          16
+        ],
+        "evidence": [
+          "sample-1",
+          "sample-3",
+          "sample-5",
+          "sample-6",
+          "sample-2"
+        ]
+      }
+    ]
+  }
+]
