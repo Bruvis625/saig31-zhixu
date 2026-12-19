@@ -76,7 +76,7 @@ function topbar(){
     settings.className='serviceTools';
     settings.innerHTML='<summary>设置</summary><div><div id="textSettings"></div></div>';
     settings.lastChild.append(tools.querySelector('.state'),status,model);
-    tools.append(settings);
+    if(!document.documentElement.dataset.demo)tools.append(settings);
     privacy();
   }
   clock();
@@ -116,6 +116,12 @@ function landing(){
     <div id="privacy"></div></div>${artwork()}</section>
     <div class="row sectionTitle"><h2>企业怎么用 AI · 虚构案例</h2></div>
     <div class="cases">${Object.entries(labels).map(([id,[name,industry,size,path]])=>`<button data-case="${id}"><i>${icon(path)}</i><span><strong>${name}</strong>${industry} · ${size}</span>${icon('arrow')}</button>`).join('')}</div>`;
+  if(document.documentElement.dataset.demo){
+    const actions=main.querySelector('.startActions')
+    actions.nextElementSibling.textContent='在线演示使用本机规则和虚构案例，请勿填写真实隐私。实时语音和云端模型请在本地完整版中配置。'
+    actions.replaceChildren($('#start'))
+    $('#start').className='primary'
+  }
   privacy();showRecent();window.scrollTo(0,0)
   const archive=document.createElement('div')
   main.querySelector('.hero').after(archive)
@@ -162,6 +168,7 @@ function render(){
   </div></aside>
   </div>`);
   $('#thread').scrollTop=$('#thread').scrollHeight;
+  if(document.documentElement.dataset.demo){$('#mic').hidden=true;main.querySelector('.audio').hidden=true}
   $('#answer').focus({preventScroll:true});
   draft($('#answer'),cancelAudio);
   $('#answer').onkeydown=e=>{if(!e.isComposing&&e.key==='Enter'&&!e.shiftKey){e.preventDefault();$('#send').click()}};
@@ -206,7 +213,7 @@ function details(a){
 function report(){
  const a=r.recommendations[selected];
  frame(2,`<div class="row reportTitle"><div><h1>${esc(r.company)}${r.fictional?' · 虚构案例':''}</h1></div>
- ${s.omni?'':'<button id="speak">'+icon('sound')+' 播报重点</button>'}<button id="backProfile">修改画像</button><button id="download" class="primary">${icon('download')} 下载 PDF</button></div>
+ ${s.omni||document.documentElement.dataset.demo?'':'<button id="speak">'+icon('sound')+' 播报重点</button>'}<button id="backProfile">修改画像</button><button id="download" class="primary">${icon('download')} 下载 PDF</button></div>
  <p class="origin">方案来源 · ${esc(r.source)}</p><details class="summary"><summary>企业现状与约束</summary>${esc(r.summary)}
  ${r.constraints.length?'<br>约束 · '+esc(r.constraints.join('、')):''}${r.unknowns.length?'<br>待确认 · '+esc(r.unknowns.join('、')):''}</details>
  ${!r.diagnosis&&r.firstUse?'<p class="firstUse"><b>先从这里开始</b>　'+esc(r.firstUse)+'</p>':''}

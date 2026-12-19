@@ -12,5 +12,5 @@ COPY package*.json ./
 COPY database/schema.sql database/schema.sql
 RUN mkdir -p database/runtime logs && chown -R node:node database/runtime logs
 USER node
-ENV SAIG_PORT=3131 SAIG_NO_WARM=1 SAIG_VOICE=off
+ENV SAIG_PORT=3131 SAIG_PUBLIC_DEMO=1 SAIG_NO_WARM=1 SAIG_VOICE=off
 CMD ["node","--disable-warning=ExperimentalWarning","--import","./server/log.js","server/main.js"]

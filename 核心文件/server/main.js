@@ -63,11 +63,15 @@ export const server=http.createServer(async(req,res)=>{
       fail(403,'ORIGIN','请使用本机启动地址访问')
     const path=new URL(req.url,url).pathname
     const get=req.method==='GET'
+    const demo=process.env.SAIG_PUBLIC_DEMO==='1'
+    if(demo&&path.startsWith('/api/')&&!/^\/api\/(?:sessions(?:\/[\w-]+(?:\/(?:turn|report))?)?|reports\/[\w-]+(?:\.pdf)?|health|launcher)$/.test(path))
+      fail(403,'DEMO','请使用本地完整版。')
     if(get && !path.startsWith('/api/')) {
       const file=path==='/'?'index.html':path.slice(1)
       const type=mime[file.split('.').pop()]
       if(type && /^[a-z\d_-]+(?:\/[a-z\d_-]+)*\.[a-z\d]+$/i.test(file)){
         const bytes=await readFile(new URL(file==='guard.js'?'./llm/guard.js':'../web/'+file,import.meta.url)).catch(()=>null)
+        if(bytes&&demo&&file==='index.html')return send(Buffer.from(bytes.toString().replace('<html lang="zh-CN">','<html lang="zh-CN" data-demo="true">')),type)
         if(bytes) return send(file==='guard.js'?Buffer.from(bytes.toString().replace('export {SAIGGuard};','')):bytes,type)
       }
     }
