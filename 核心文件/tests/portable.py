@@ -41,6 +41,7 @@ app=app.replace("if(s.status!=='interviewing')return review();","if(s.status!=='
 app=app.replace("无法连接本机服务，请检查服务后重试","处理失败，请使用新版 Chrome 或 Edge 重试").replace("case 'start':run","case 'start':automatic=false;muted=true;run")
 app=app.split("api('health').then")[0]
 bundle.append('(()=>{\n'+app+'\n})();')
+bundle.insert(0,read('web/theme.js'))
 html=read('web/index.html')
 html=swap(html,'<link rel="stylesheet"','</head>','<style>'+read('web/theme.css')+''' 
 .hero .startActions{justify-content:flex-start;gap:14px}

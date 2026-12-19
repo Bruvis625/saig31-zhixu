@@ -224,7 +224,7 @@ function showRecent(){
  if(!list.length)return
  const panel=document.createElement('section')
  panel.className='recent'
- panel.innerHTML='<h2>最近诊断</h2><p>本标签页内可继续。闲置四小时或重启服务后失效。</p>'
+ panel.innerHTML='<h2>最近诊断</h2><p>本标签页内可继续。闲置四小时后失效。</p>'
  for(const d of list){
    const b=document.createElement('button')
    b.textContent=new Date(d.at).toLocaleTimeString('zh-CN')+' · '+d.label

@@ -34,7 +34,7 @@ import QR from './qr/index.js'
 import {fail} from '../contracts/index.js'
 
 const token=()=>randomBytes(24).toString('base64url')
-const assets=new Map([['/','mobile.html'],['/mobile.css','mobile.css'],['/mobile.js','mobile.js'],['/phone.js','phone.js'],['/rtc.js','rtc.js']])
+const assets=new Map([['/','mobile.html'],['/mobile.css','mobile.css'],['/theme.js','theme.js'],['/mobile.js','mobile.js'],['/phone.js','phone.js'],['/rtc.js','rtc.js']])
 let active
 function end(p){
   if(!p||active!==p)return

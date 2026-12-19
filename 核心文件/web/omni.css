@@ -52,3 +52,11 @@ meter{width:70px;height:12px;accent-color:#21866f}
 #saveNotice{color:#923923}
 header #homeLink{color:#24468d;font-size:15px;white-space:nowrap}
 @media(max-width:490px){.clock{flex-direction:column;gap:0}header h1{font-size:16px}}
+@media(max-width:410px){
+ header .wrap{gap:4px}
+ header h1{font-size:15px}
+ header #homeLink{font-size:14px}
+ .clock{font-size:12px}
+ .statusLine{gap:6px}
+ .statusLine h2{font-size:16px}
+}
