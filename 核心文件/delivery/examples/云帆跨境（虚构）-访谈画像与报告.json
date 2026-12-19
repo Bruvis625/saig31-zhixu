@@ -8,7 +8,7 @@
     },
     {
       "role": "user",
-      "turnId": "de7fd677-8e7c-4c64-af55-b319b70df6f3",
+      "turnId": "0a8c0302-7c0a-4d8d-a8e1-4fbeab47b72e",
       "field": "business",
       "content": "云帆跨境(虚构)主营家居用品跨境电商。"
     },
@@ -19,7 +19,7 @@
     },
     {
       "role": "user",
-      "turnId": "3ece1d81-129c-4466-aa27-b99c9b1b05d0",
+      "turnId": "ea1acedf-b06e-4785-9a5f-cbd548a9b6de",
       "field": "size",
       "content": "团队 12 人。"
     },
@@ -30,7 +30,7 @@
     },
     {
       "role": "user",
-      "turnId": "df8d17a0-4528-4081-9903-c293f4078a5b",
+      "turnId": "2bb59914-6509-4e91-9093-0a7038740451",
       "field": "pain",
       "content": "客服用 AI 翻译英德邮件后仍经常把售后工单分错组。"
     },
@@ -41,7 +41,7 @@
     },
     {
       "role": "user",
-      "turnId": "8b9b0f14-45e2-4152-bf01-b0afaba64f6b",
+      "turnId": "f1781044-d016-4d38-b473-5117aa919e81",
       "field": "process",
       "content": "客服手动查物流后再转给相应小组处理。"
     },
@@ -52,7 +52,7 @@
     },
     {
       "role": "user",
-      "turnId": "165cdfd8-eaeb-4bfc-971d-ec243a2f20d2",
+      "turnId": "ccebc626-56bf-4ed7-ac88-242c405b019d",
       "field": "data",
       "content": "能导出工单、商品说明和退货记录。"
     },
@@ -63,7 +63,7 @@
     },
     {
       "role": "user",
-      "turnId": "3d63fcc8-ea48-4bfc-afdf-50b8a43c72b1",
+      "turnId": "f4255f4b-9d0a-4843-a041-a20a01368857",
       "field": "limits",
       "content": "物流只读,退款必须主管审批,不能自动回复。"
     },
@@ -74,7 +74,7 @@
     },
     {
       "role": "user",
-      "turnId": "da1365b7-1c5d-4f7c-a7de-d4abd7d9a4f7",
+      "turnId": "5ef4c825-8d9a-42cb-8886-56d963339f1c",
       "field": "goal",
       "content": "想把翻译升级为有原文依据的 AI 分流建议,用已结工单核对语种、意图和转交小组。"
     },
@@ -85,7 +85,7 @@
     },
     {
       "role": "user",
-      "turnId": "8edd37d4-0798-476d-809c-47c2c15f63d3",
+      "turnId": "b820d34c-bbaa-4ee3-844e-ab1ecc517125",
       "field": "budget",
       "content": "跳过，待确认"
     },
@@ -96,7 +96,7 @@
     },
     {
       "role": "user",
-      "turnId": "bf418e57-3cfa-440d-823b-cfbda2840fb9",
+      "turnId": "54582baa-28da-4567-8d81-4b5df1e33cf4",
       "field": "deadline",
       "content": "希望在旺季前做完第一轮验证。"
     },
@@ -110,56 +110,56 @@
       "value": "云帆跨境(虚构)主营家居用品跨境电商",
       "state": "known",
       "sourceTurnIds": [
-        "de7fd677-8e7c-4c64-af55-b319b70df6f3"
+        "0a8c0302-7c0a-4d8d-a8e1-4fbeab47b72e"
       ]
     },
     "size": {
       "value": "团队 12 人",
       "state": "known",
       "sourceTurnIds": [
-        "3ece1d81-129c-4466-aa27-b99c9b1b05d0"
+        "ea1acedf-b06e-4785-9a5f-cbd548a9b6de"
       ]
     },
     "pain": {
       "value": "客服用 AI 翻译英德邮件后仍经常把售后工单分错组",
       "state": "known",
       "sourceTurnIds": [
-        "df8d17a0-4528-4081-9903-c293f4078a5b"
+        "2bb59914-6509-4e91-9093-0a7038740451"
       ]
     },
     "process": {
       "value": "客服手动查物流后再转给相应小组处理",
       "state": "known",
       "sourceTurnIds": [
-        "8b9b0f14-45e2-4152-bf01-b0afaba64f6b"
+        "f1781044-d016-4d38-b473-5117aa919e81"
       ]
     },
     "data": {
       "value": "能导出工单、商品说明和退货记录",
       "state": "known",
       "sourceTurnIds": [
-        "165cdfd8-eaeb-4bfc-971d-ec243a2f20d2"
+        "ccebc626-56bf-4ed7-ac88-242c405b019d"
       ]
     },
     "limits": {
       "value": "物流只读，退款必须主管审批，不能自动回复",
       "state": "known",
       "sourceTurnIds": [
-        "3d63fcc8-ea48-4bfc-afdf-50b8a43c72b1"
+        "f4255f4b-9d0a-4843-a041-a20a01368857"
       ]
     },
     "goal": {
       "value": "想把翻译升级为有原文依据的 AI 分流建议，用已结工单核对语种、意图和转交小组",
       "state": "known",
       "sourceTurnIds": [
-        "da1365b7-1c5d-4f7c-a7de-d4abd7d9a4f7"
+        "5ef4c825-8d9a-42cb-8886-56d963339f1c"
       ]
     },
     "approver": {
       "value": "主管",
       "state": "known",
       "sourceTurnIds": [
-        "3d63fcc8-ea48-4bfc-afdf-50b8a43c72b1"
+        "f4255f4b-9d0a-4843-a041-a20a01368857"
       ]
     },
     "budget": {
@@ -174,7 +174,7 @@
     }
   },
   "report": {
-    "id": "9aeb8571-954f-4315-8f68-c30097056763",
+    "id": "7ee9a328-e74c-4f6b-83b4-01d3530d4802",
     "firstUse": "客服先用获准的多语种 AI 工具盲测已结工单，隐藏原分组。让 AI 圈出意图证据，按分组表核对建议。主管逐条复查错分，混合诉求留给人工。",
     "revision": 9,
     "company": "云帆跨境",
@@ -184,56 +184,56 @@
         "value": "云帆跨境(虚构)主营家居用品跨境电商",
         "state": "known",
         "sourceTurnIds": [
-          "de7fd677-8e7c-4c64-af55-b319b70df6f3"
+          "0a8c0302-7c0a-4d8d-a8e1-4fbeab47b72e"
         ]
       },
       "size": {
         "value": "团队 12 人",
         "state": "known",
         "sourceTurnIds": [
-          "3ece1d81-129c-4466-aa27-b99c9b1b05d0"
+          "ea1acedf-b06e-4785-9a5f-cbd548a9b6de"
         ]
       },
       "pain": {
         "value": "客服用 AI 翻译英德邮件后仍经常把售后工单分错组",
         "state": "known",
         "sourceTurnIds": [
-          "df8d17a0-4528-4081-9903-c293f4078a5b"
+          "2bb59914-6509-4e91-9093-0a7038740451"
         ]
       },
       "process": {
         "value": "客服手动查物流后再转给相应小组处理",
         "state": "known",
         "sourceTurnIds": [
-          "8b9b0f14-45e2-4152-bf01-b0afaba64f6b"
+          "f1781044-d016-4d38-b473-5117aa919e81"
         ]
       },
       "data": {
         "value": "能导出工单、商品说明和退货记录",
         "state": "known",
         "sourceTurnIds": [
-          "165cdfd8-eaeb-4bfc-971d-ec243a2f20d2"
+          "ccebc626-56bf-4ed7-ac88-242c405b019d"
         ]
       },
       "limits": {
         "value": "物流只读，退款必须主管审批，不能自动回复",
         "state": "known",
         "sourceTurnIds": [
-          "3d63fcc8-ea48-4bfc-afdf-50b8a43c72b1"
+          "f4255f4b-9d0a-4843-a041-a20a01368857"
         ]
       },
       "goal": {
         "value": "想把翻译升级为有原文依据的 AI 分流建议，用已结工单核对语种、意图和转交小组",
         "state": "known",
         "sourceTurnIds": [
-          "da1365b7-1c5d-4f7c-a7de-d4abd7d9a4f7"
+          "5ef4c825-8d9a-42cb-8886-56d963339f1c"
         ]
       },
       "approver": {
         "value": "主管",
         "state": "known",
         "sourceTurnIds": [
-          "3d63fcc8-ea48-4bfc-afdf-50b8a43c72b1"
+          "f4255f4b-9d0a-4843-a041-a20a01368857"
         ]
       },
       "budget": {
@@ -273,13 +273,13 @@
         "acceptance": "分别输入英德查件单与退款单，核对查件分组、退款待批且无写入",
         "rankReason": "对应当前痛点，先对照历史工单验证分流，查询物流无需写权限。",
         "sourceTurnIds": [
-          "de7fd677-8e7c-4c64-af55-b319b70df6f3",
-          "df8d17a0-4528-4081-9903-c293f4078a5b",
-          "da1365b7-1c5d-4f7c-a7de-d4abd7d9a4f7",
-          "165cdfd8-eaeb-4bfc-971d-ec243a2f20d2",
-          "8b9b0f14-45e2-4152-bf01-b0afaba64f6b",
-          "3d63fcc8-ea48-4bfc-afdf-50b8a43c72b1",
-          "3ece1d81-129c-4466-aa27-b99c9b1b05d0"
+          "0a8c0302-7c0a-4d8d-a8e1-4fbeab47b72e",
+          "2bb59914-6509-4e91-9093-0a7038740451",
+          "5ef4c825-8d9a-42cb-8886-56d963339f1c",
+          "ccebc626-56bf-4ed7-ac88-242c405b019d",
+          "f1781044-d016-4d38-b473-5117aa919e81",
+          "f4255f4b-9d0a-4843-a041-a20a01368857",
+          "ea1acedf-b06e-4785-9a5f-cbd548a9b6de"
         ],
         "quote": {
           "tasks": [
@@ -370,12 +370,12 @@
         "acceptance": "输入容量不一致的译文，逐字标出原值与建议值，无发布动作",
         "rankReason": "对应当前痛点，可以对照单个商品的规格核查译文，发布由运营把关。",
         "sourceTurnIds": [
-          "de7fd677-8e7c-4c64-af55-b319b70df6f3",
-          "df8d17a0-4528-4081-9903-c293f4078a5b",
-          "da1365b7-1c5d-4f7c-a7de-d4abd7d9a4f7",
-          "165cdfd8-eaeb-4bfc-971d-ec243a2f20d2",
-          "3d63fcc8-ea48-4bfc-afdf-50b8a43c72b1",
-          "3ece1d81-129c-4466-aa27-b99c9b1b05d0"
+          "0a8c0302-7c0a-4d8d-a8e1-4fbeab47b72e",
+          "2bb59914-6509-4e91-9093-0a7038740451",
+          "5ef4c825-8d9a-42cb-8886-56d963339f1c",
+          "ccebc626-56bf-4ed7-ac88-242c405b019d",
+          "f4255f4b-9d0a-4843-a041-a20a01368857",
+          "ea1acedf-b06e-4785-9a5f-cbd548a9b6de"
         ],
         "quote": {
           "tasks": [
@@ -466,10 +466,10 @@
         "acceptance": "明确原因与空白原因各一单，后者保持待核，不触发退款",
         "rankReason": "建议先核实适用性，先统一原因标签，再回看历史退货记录，避免误作退款决定。",
         "sourceTurnIds": [
-          "de7fd677-8e7c-4c64-af55-b319b70df6f3",
-          "df8d17a0-4528-4081-9903-c293f4078a5b",
-          "3d63fcc8-ea48-4bfc-afdf-50b8a43c72b1",
-          "3ece1d81-129c-4466-aa27-b99c9b1b05d0"
+          "0a8c0302-7c0a-4d8d-a8e1-4fbeab47b72e",
+          "2bb59914-6509-4e91-9093-0a7038740451",
+          "f4255f4b-9d0a-4843-a041-a20a01368857",
+          "ea1acedf-b06e-4785-9a5f-cbd548a9b6de"
         ],
         "quote": {
           "tasks": [
@@ -547,6 +547,6 @@
     "source": "本机规则匹配",
     "modelRequested": false,
     "pricingVersion": "SAIG-31 v1.1",
-    "pdfUrl": "/api/reports/9aeb8571-954f-4315-8f68-c30097056763.pdf"
+    "pdfUrl": "/api/reports/7ee9a328-e74c-4f6b-83b4-01d3530d4802.pdf"
   }
 }

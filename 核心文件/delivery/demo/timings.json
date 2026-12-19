@@ -4,12 +4,12 @@
     {
       "company": "星禾餐饮",
       "fictional": true,
-      "start": "2026-12-19T17:29:12.839+08:00",
+      "start": "2026-12-19T18:53:52.723+08:00",
       "originalLimits": "门店系统可以通过接口读取",
       "questions": 9,
       "engine": "本地规则 · 未授权云端",
-      "end": "2026-12-19T17:29:20.276+08:00",
-      "elapsedSeconds": 7.438,
+      "end": "2026-12-19T18:54:02.040+08:00",
+      "elapsedSeconds": 9.317,
       "pages": 5,
       "filename": "星禾餐饮-AI诊断-v10.pdf",
       "results": [
@@ -64,11 +64,11 @@
     {
       "company": "恒拓精密",
       "fictional": true,
-      "start": "2026-12-19T17:29:32.370+08:00",
+      "start": "2026-12-19T18:54:14.328+08:00",
       "questions": 10,
       "engine": "本地规则 · 未授权云端",
-      "end": "2026-12-19T17:29:34.890+08:00",
-      "elapsedSeconds": 2.52,
+      "end": "2026-12-19T18:54:18.411+08:00",
+      "elapsedSeconds": 4.083,
       "pages": 5,
       "filename": "恒拓精密-AI诊断-v10.pdf",
       "results": [
@@ -123,11 +123,11 @@
     {
       "company": "云帆跨境",
       "fictional": true,
-      "start": "2026-12-19T17:29:35.242+08:00",
+      "start": "2026-12-19T18:54:18.868+08:00",
       "questions": 9,
       "engine": "本地规则 · 未授权云端",
-      "end": "2026-12-19T17:29:37.833+08:00",
-      "elapsedSeconds": 2.591,
+      "end": "2026-12-19T18:54:23.111+08:00",
+      "elapsedSeconds": 4.243,
       "pages": 5,
       "filename": "云帆跨境-AI诊断-v9.pdf",
       "results": [
@@ -182,11 +182,11 @@
     {
       "company": "苔原园艺",
       "fictional": true,
-      "start": "2026-12-19T17:29:38.133+08:00",
+      "start": "2026-12-19T18:54:23.561+08:00",
       "questions": 10,
       "engine": "本地规则 · 未授权云端",
-      "end": "2026-12-19T17:29:40.700+08:00",
-      "elapsedSeconds": 2.567,
+      "end": "2026-12-19T18:54:27.754+08:00",
+      "elapsedSeconds": 4.193,
       "pages": 5,
       "filename": "苔原园艺-AI诊断-v10.pdf",
       "results": [

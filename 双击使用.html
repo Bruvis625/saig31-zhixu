@@ -384,6 +384,66 @@ h2{font-size:18px}
  .recordings span{width:100%;font-size:14px}
 }
 @media(max-width:430px){#tools:has(#new) .state{font-size:11px;padding:4px 6px}}
+:root{color-scheme:light;--surface:#fff}
+#themeToggle{display:inline-flex;gap:7px;padding:8px 12px;border:1px solid var(--line);font-size:14px;white-space:nowrap;background:var(--surface);color:var(--ink);margin:0;min-height:38px;flex:none}
+#themeToggle:hover{background:var(--wash);color:var(--blue)}
+main>#themeToggle{float:right}
+html[data-theme="dark"]{
+ color-scheme:dark;--paper:#0e1625;--ink:#eef4ff;--muted:#b3c2d9;--surface:#172337;--line:#33455f;--blue:#9abfff;--wash:#223757;--shadow:0 6px 20px #0002
+}
+:root[data-theme="dark"] :is(header,.panel,dialog,.cases button,nav>button,.tabs .chosen,.call,.serviceTools>div,.recordings,.recent){background:var(--surface);border-color:var(--line)}
+[data-theme="dark"] :is(.serviceTools,main p,#hint,.speechPrefs summary,.workspace .profile summary){color:var(--muted)}
+[data-theme="dark"] .hero{background:linear-gradient(110deg,#1b3051,#253e71);box-shadow:inset 0 0 0 1px #375384}
+[data-theme="dark"] :is(.hero,.briefing,.liveTop,#panel) p{color:#dbe5fa}
+[data-theme="dark"] :is(.primary:not(.hero button,#connectCall),#notice button){background:#a8c8ff;color:#0d2140}
+[data-theme="dark"] :is(.primary:not(.hero button,#connectCall),#notice button):hover{background:#c4d9ff}
+[data-theme="dark"] :is(.tabs,.composer,textarea,#callText,.inputDevice select,.line.caller,.ask){background:var(--paper);color:var(--ink);border-color:var(--line)}
+[data-theme="dark"] .ask{border-left-color:#ff885e}
+[data-theme="dark"] #answer::placeholder{color:#9bacc6}
+[data-theme="dark"] :is(.bubble.user,nav>button.chosen,#notice){background:#294c7f;color:white}
+[data-theme="dark"] nav>button.chosen{border-color:#709bdd}
+[data-theme="dark"] :is(.reason,.math,.practice,.firstUse,.practice p,.recordings button,.practice button,#tools #new,#history p,#partial:not(:empty),#pause,#repeat,#refresh,#archive button){background:var(--wash);color:#dbe9ff;border-color:#436087}
+[data-theme="dark"] :is(.recordings>div,.recordings){border-color:var(--line)}
+[data-theme="dark"] :is(#history .user,.cases button:nth-child(3) i){background:#163f40;color:#b4f1df}
+[data-theme="dark"] :is(#devices .ready,.caller b){color:#88dec9}
+[data-theme="dark"] :is(#recordState,#saveNotice,#devices .waiting,.recordings button:last-of-type,#editError){color:#ffa88b}
+[data-theme="dark"] :is(.gap,.hangup,.cases button:first-child i,#archive .live,#finishCall){background:#4a302d;color:#ffccae}
+[data-theme="dark"] :is(#revoke,#reportHint,header #homeLink,a){color:var(--blue)}
+[data-theme="dark"] .briefing,[data-theme="dark"] .liveTop{background:#203556;color:white}
+@media(max-width:760px){
+ #themeToggle{width:38px;padding:0;height:38px}
+ #themeToggle span{display:none}
+ header .wrap{gap:8px}
+ #tools{min-width:0}
+ .state{min-width:0;max-width:40vw;overflow-wrap:anywhere}
+ .hero{margin-top:18px;padding:23px 20px}
+ .hero h1{margin:6px 0 12px}
+ .hero .startActions{margin-top:19px;gap:10px}
+ .hero .startActions+p{margin-top:12px}
+ .sectionTitle{margin:22px 0 12px}
+ .sectionTitle h2{font-size:18px}
+ .cases button{padding:14px;min-width:0}
+ .cases i{flex:none}
+}
+@media(max-width:410px){
+ #tools:has(#new) .state{display:none}
+ .flow{gap:6px}
+ .flow span+span:before{width:8px;margin-right:6px}
+ .hero h1{font-size:clamp(22px,6.65vw,27px)}
+}
+@media(max-width:365px){
+ .reportTitle>button{font-size:13px;padding:8px 6px}
+ .reportTitle #speak{margin-left:0}
+ #home{letter-spacing:0}
+}
+[data-theme="dark"] .recordings summary{color:var(--blue)}
+[data-theme="dark"] #answer{color:var(--ink)}
+[data-theme="dark"] .primary:disabled{opacity:.55}
+[data-theme="dark"] :is(.recent,.recordings) button:hover{background:#2c4973;color:#fff}
+@media(max-width:490px){
+ .serviceTools>div{right:-46px;width:min(300px,91vw)}
+ .recordings button{flex:1}
+}
  
 .hero .startActions{justify-content:flex-start;gap:14px}
 .hero .startActions #start{background:#ff6939;color:#121e35;border:1px solid #ff6939}
@@ -410,6 +470,42 @@ h2{font-size:18px}
     </form>
   </dialog>
 <script>
+;(()=>{
+ const root=document.documentElement, key='zhixu-theme', system=matchMedia('(prefers-color-scheme: dark)')
+ const preference=()=>{try{return localStorage.getItem(key)}catch{return null}}
+ const resolve=()=>preference() || (system.matches?'dark':'light')
+ let button
+ function apply(mode){
+   const dark=mode==='dark'
+   root.dataset.theme=dark?'dark':'light'
+   document.querySelector('meta[name="theme-color"]')?.setAttribute('content',dark?'#101928':'#f4f6fa')
+   if(!button)return
+   const target=dark?'浅色':'深色'
+   button.title='切换至'+target+'主题'
+   button.setAttribute('aria-label',button.title)
+   button.innerHTML='<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(dark?'<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4L19 5"/>':'<path d="M21 13a9 9 0 1 1-10-10 7.5 7.5 0 0 0 10 10Z"/>')+'</svg><span>'+target+'</span>'
+ }
+ apply(resolve())
+ function mount(){
+   button=document.createElement('button')
+   button.id='themeToggle';button.type='button'
+   button.onclick=()=>{
+     const mode=root.dataset.theme==='dark'?'light':'dark'
+     try{localStorage.setItem(key,mode)}catch{}
+     apply(mode)
+   }
+   const header=document.querySelector('header .wrap,header:not(:has(.wrap))')
+   if(header)header.append(button)
+   else document.querySelector('main').prepend(button)
+   apply(root.dataset.theme)
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount,{once:true})
+ else mount()
+ system.addEventListener('change',()=>{if(!preference())apply(resolve())})
+ window.addEventListener('storage',e=>{if(e.key===key||!e.key)apply(resolve())})
+ window.addEventListener('pageshow',e=>{if(e.persisted)apply(resolve())})
+})()
+
 const randomUUID=()=>crypto.randomUUID(),configured=()=>false;
 const {fields,fail,validate,prohibited}=(()=>{
 const fields = ['business','size','pain','process','data','limits','goal','approver','budget','deadline']
@@ -586,6 +682,15 @@ function createSession({mode='live',caseId,cloudConsent=false,phoneLine=false}={
   sessions.set(s,meta);
   ask(s,meta);
   return s;
+}
+
+// Preserve the cursor and replay protection without exposing them through the API.
+function interviewState(s){
+  const {limit,asked,seen,localOnly,next}=sessions.get(s)
+  return {limit,asked:[...asked],seen:[...seen],localOnly,next}
+}
+function resumeInterview(s,meta){
+  sessions.set(s,{...meta,asked:new Set(meta.asked),seen:new Map(meta.seen),busy:false})
 }
 
 async function turn(s, body) {
@@ -1267,13 +1372,45 @@ const {create,read,update,generate,getReport}=(()=>{
 
 
 
+
 const sessions=new Map(), reports=new Map()
 const ttl=4*60*60*1000
-function expire() {
-  for(const [id,e] of sessions) if(Date.now()-e.last>ttl && !e.busy) {
-    reports.delete(e.session.reportId)
-    sessions.delete(id)
+// The standalone, offline HTML bundle omits Node imports. The server always opens SQLite.
+const storage=typeof openStorage==='function'?openStorage():null
+function restoreRow({session,meta,last,report}){
+  resumeInterview(session,meta)
+  sessions.set(session.id,{session,last,busy:false})
+  if(report)reports.set(report.id,report)
+}
+if(storage)for(const row of storage.restore(Date.now()-ttl))restoreRow(row)
+
+function save(s){
+  const e=sessions.get(s.id)
+  e.last=Date.now()
+  if(!storage)return
+  try{
+    storage.write(s,interviewState(s),e.last,reports.get(s.reportId))
+  }catch(error){
+    sessions.delete(s.id)
+    reports.delete(s.reportId)
+    const row=storage.previous(s.id)
+    if(row)restoreRow(row)
+    throw error
   }
+}
+function drop(id,e){
+  storage?.remove(id)
+  reports.delete(e.session.reportId)
+  sessions.delete(id)
+}
+function expire() {
+  for(const [id,e] of sessions) if(Date.now()-e.last>ttl && !e.busy) drop(id,e)
+}
+function deleteSession(id){
+  const e=lookup(id)
+  if(e.busy)fail(409,'BUSY','正在处理，请稍后重试')
+  drop(id,e)
+  return {deleted:true}
 }
 setInterval(expire,60000)
 
@@ -1300,12 +1437,15 @@ async function create(body) {
     if(s.status==='interviewing') await turn(s,{revision:s.revision,action:'finish',turnId:'end',text:''})
   }
   sessions.set(s.id,{session:s,last:Date.now(),busy:false})
+  save(s)
   return s
 }
 function lookup(id){
   const e=sessions.get(id)
-  if(!e) fail(404,'SESSION','会话已过期，请重新开始')
+  if(e&&!e.busy&&Date.now()-e.last>ttl)drop(id,e)
+  if(!sessions.has(id)) fail(404,'SESSION','会话已过期，请重新开始')
   e.last=Date.now()
+  storage?.touch(id,e.last)
   return e
 }
 const read=id=>lookup(id).session
@@ -1325,6 +1465,7 @@ async function update(id,b) {
       reports.delete(s.reportId)
       delete s.reportId; s.status='review'
     }
+    save(s)
     return s
   } finally {if(!interrupted)e.busy=false}
 }
@@ -1351,6 +1492,7 @@ async function generateWithModel(id,b){
     reports.delete(s.reportId)
     delete s.reportId
     s.status='review'
+    save(s)
   }
   if(!useModel)return generate(id,b)
   e.busy=true
@@ -1406,10 +1548,13 @@ function publish(s,recommendations,source,diagnosis){
   reports.set(rid,report)
   s.status='reported'
   s.reportId=rid
+  save(s)
   return report
 }
 function getReport(id) {
+  expire()
   const r=reports.get(id)
+  if(r)for(const [sessionId,e] of sessions)if(e.session.reportId===id){lookup(sessionId);break}
   if(!r) fail(410,'EXPIRED','报告已过期，请重新确认画像')
   return r
 }
@@ -1420,6 +1565,7 @@ function importOmni({rows,revoked,analysisConsent}){
   if(sessions.size>=500)fail(503,'LIMIT','会话已满')
   const s=nativeReview(rows,revoked===true,'千问原生语音')
   sessions.set(s.id,{session:s,last:Date.now(),busy:false})
+  save(s)
   return s
 }
 
@@ -1579,6 +1725,12 @@ function landing(){
     <div id="privacy"></div></div>${artwork()}</section>
     <div class="row sectionTitle"><h2>企业怎么用 AI · 虚构案例</h2></div>
     <div class="cases">${Object.entries(labels).map(([id,[name,industry,size,path]])=>`<button data-case="${id}"><i>${icon(path)}</i><span><strong>${name}</strong>${industry} · ${size}</span>${icon('arrow')}</button>`).join('')}</div>`;
+  if(document.documentElement.dataset.demo){
+    const actions=main.querySelector('.startActions')
+    actions.nextElementSibling.textContent='在线演示使用本机规则和虚构案例，请勿填写真实隐私。实时语音和云端模型请在本地完整版中配置。'
+    actions.replaceChildren($('#start'))
+    $('#start').className='primary'
+  }
   privacy();showRecent();window.scrollTo(0,0)
   const archive=document.createElement('div')
   main.querySelector('.hero').after(archive)
@@ -1625,6 +1777,7 @@ function render(){
   </div></aside>
   </div>`);
   $('#thread').scrollTop=$('#thread').scrollHeight;
+  if(document.documentElement.dataset.demo){$('#mic').hidden=true;main.querySelector('.audio').hidden=true}
   $('#answer').focus({preventScroll:true});
   draft($('#answer'),cancelAudio);
   $('#answer').onkeydown=e=>{if(!e.isComposing&&e.key==='Enter'&&!e.shiftKey){e.preventDefault();$('#send').click()}};
@@ -1669,7 +1822,7 @@ function details(a){
 function report(){
  const a=r.recommendations[selected];
  frame(2,`<div class="row reportTitle"><div><h1>${esc(r.company)}${r.fictional?' · 虚构案例':''}</h1></div>
- ${s.omni?'':'<button id="speak">'+icon('sound')+' 播报重点</button>'}<button id="backProfile">修改画像</button><button id="download" class="primary">${icon('download')} 下载报告</button><button id="printReport">打印 / 保存 PDF</button></div>
+ ${s.omni||document.documentElement.dataset.demo?'':'<button id="speak">'+icon('sound')+' 播报重点</button>'}<button id="backProfile">修改画像</button><button id="download" class="primary">${icon('download')} 下载报告</button><button id="printReport">打印 / 保存 PDF</button></div>
  <p class="origin">方案来源 · ${esc(r.source)}</p><details class="summary"><summary>企业现状与约束</summary>${esc(r.summary)}
  ${r.constraints.length?'<br>约束 · '+esc(r.constraints.join('、')):''}${r.unknowns.length?'<br>待确认 · '+esc(r.unknowns.join('、')):''}</details>
  ${!r.diagnosis&&r.firstUse?'<p class="firstUse"><b>先从这里开始</b>　'+esc(r.firstUse)+'</p>':''}
@@ -1687,7 +1840,7 @@ function showRecent(){
  if(!list.length)return
  const panel=document.createElement('section')
  panel.className='recent'
- panel.innerHTML='<h2>最近诊断</h2><p>本标签页内可继续。闲置四小时或重启服务后失效。</p>'
+ panel.innerHTML='<h2>最近诊断</h2><p>本标签页内可继续。闲置四小时后失效。</p>'
  for(const d of list){
    const b=document.createElement('button')
    b.textContent=new Date(d.at).toLocaleTimeString('zh-CN')+' · '+d.label

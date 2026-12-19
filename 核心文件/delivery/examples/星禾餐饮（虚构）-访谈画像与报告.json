@@ -8,7 +8,7 @@
     },
     {
       "role": "user",
-      "turnId": "d333c42a-a4fe-4b88-bba8-3949329fa689",
+      "turnId": "fb2ce436-7d4a-4415-a104-8b104e9663a1",
       "field": "business",
       "content": "星禾餐饮(虚构)主营连锁快餐。"
     },
@@ -19,7 +19,7 @@
     },
     {
       "role": "user",
-      "turnId": "54267316-c888-4e4f-b280-2792ab07e669",
+      "turnId": "2cd62f3b-bb29-4b67-9340-67965855e83b",
       "field": "size",
       "content": "一共 8 家门店。"
     },
@@ -30,7 +30,7 @@
     },
     {
       "role": "user",
-      "turnId": "07879a1f-c934-4268-855e-1f06765e0384",
+      "turnId": "57cb516b-325e-4c80-b758-2792132e76e6",
       "field": "pain",
       "content": "没用过 AI 的督导经常漏跟巡店整改,想知道督导能先从哪一步试起。"
     },
@@ -41,7 +41,7 @@
     },
     {
       "role": "user",
-      "turnId": "19361c38-11b0-4949-af23-4abe0594cc15",
+      "turnId": "2625ecc3-7088-4083-bb69-0cb90fd26bda",
       "field": "process",
       "content": "督导手工整理问题交由区域经理确认后派单。"
     },
@@ -52,7 +52,7 @@
     },
     {
       "role": "user",
-      "turnId": "7d8dcf4d-fa44-48a5-b1a4-30b48cf6b752",
+      "turnId": "fa6f938a-983a-460b-b479-1612654eb7e1",
       "field": "data",
       "content": "有分店 Excel 巡店表、匿名点评和闭店手册。"
     },
@@ -63,7 +63,7 @@
     },
     {
       "role": "user",
-      "turnId": "aaf81c2c-86bb-44b6-9cb8-2489e9db450b",
+      "turnId": "e16e2e77-b604-4f7d-a92f-4566d2d0c331",
       "field": "limits",
       "content": "门店系统可以通过接口读取。"
     },
@@ -74,7 +74,7 @@
     },
     {
       "role": "user",
-      "turnId": "6b71357c-e8f4-486b-aa86-d7f87fa953bc",
+      "turnId": "09d7e22f-0087-4192-a4e0-014dc8702567",
       "field": "goal",
       "content": "先试用 AI 把巡店口述整理成表,对照原记录查漏项,再由人确认整改人和复核状态。"
     },
@@ -85,7 +85,7 @@
     },
     {
       "role": "user",
-      "turnId": "af668d29-0240-47a0-bd85-e88771b8a8c6",
+      "turnId": "08baa066-8969-4850-8115-658533205bbc",
       "field": "budget",
       "content": "跳过，待确认"
     },
@@ -96,7 +96,7 @@
     },
     {
       "role": "user",
-      "turnId": "0c016e49-2618-4cb3-abc3-07798fddbb33",
+      "turnId": "b2ac7903-5988-499e-8709-5b319c4d555c",
       "field": "deadline",
       "content": "下个月先在两家店试用。"
     },
@@ -106,7 +106,7 @@
     },
     {
       "role": "user",
-      "turnId": "8aeb9651-7a29-406d-8ab0-c5f94785d2be",
+      "turnId": "51b59efa-4dec-4e97-b08a-b90444621811",
       "field": "limits",
       "content": "修改接入限制：只能导入 Excel 且没有系统接口,缺图不能直接结案。"
     }
@@ -116,56 +116,56 @@
       "value": "星禾餐饮(虚构)主营连锁快餐",
       "state": "known",
       "sourceTurnIds": [
-        "d333c42a-a4fe-4b88-bba8-3949329fa689"
+        "fb2ce436-7d4a-4415-a104-8b104e9663a1"
       ]
     },
     "size": {
       "value": "一共 8 家门店",
       "state": "known",
       "sourceTurnIds": [
-        "54267316-c888-4e4f-b280-2792ab07e669"
+        "2cd62f3b-bb29-4b67-9340-67965855e83b"
       ]
     },
     "pain": {
       "value": "没用过 AI 的督导经常漏跟巡店整改",
       "state": "known",
       "sourceTurnIds": [
-        "07879a1f-c934-4268-855e-1f06765e0384"
+        "57cb516b-325e-4c80-b758-2792132e76e6"
       ]
     },
     "process": {
       "value": "督导手工整理问题交由区域经理确认后派单",
       "state": "known",
       "sourceTurnIds": [
-        "19361c38-11b0-4949-af23-4abe0594cc15"
+        "2625ecc3-7088-4083-bb69-0cb90fd26bda"
       ]
     },
     "data": {
       "value": "有分店 Excel 巡店表、匿名点评和闭店手册",
       "state": "known",
       "sourceTurnIds": [
-        "7d8dcf4d-fa44-48a5-b1a4-30b48cf6b752"
+        "fa6f938a-983a-460b-b479-1612654eb7e1"
       ]
     },
     "limits": {
       "value": "只能导入 Excel 且没有系统接口,缺图不能直接结案。",
       "state": "known",
       "sourceTurnIds": [
-        "8aeb9651-7a29-406d-8ab0-c5f94785d2be"
+        "51b59efa-4dec-4e97-b08a-b90444621811"
       ]
     },
     "goal": {
       "value": "先试用 AI 把巡店口述整理成表",
       "state": "known",
       "sourceTurnIds": [
-        "6b71357c-e8f4-486b-aa86-d7f87fa953bc"
+        "09d7e22f-0087-4192-a4e0-014dc8702567"
       ]
     },
     "approver": {
       "value": "区域经理",
       "state": "known",
       "sourceTurnIds": [
-        "19361c38-11b0-4949-af23-4abe0594cc15"
+        "2625ecc3-7088-4083-bb69-0cb90fd26bda"
       ]
     },
     "budget": {
@@ -177,12 +177,12 @@
       "value": "下个月先在两家店试用",
       "state": "known",
       "sourceTurnIds": [
-        "0c016e49-2618-4cb3-abc3-07798fddbb33"
+        "b2ac7903-5988-499e-8709-5b319c4d555c"
       ]
     }
   },
   "report": {
-    "id": "7226c987-89bb-4efe-b2b6-4a6b3f055d83",
+    "id": "623b3c6b-cc85-4c02-82e9-8161367fd7f1",
     "firstUse": "督导先在获准的 AI 对话工具里试一条虚构巡店记录。用表格筛缺图，用 AI 读懂不同说法。区域经理对照原行查漏项，再决定是否批量导入。",
     "revision": 10,
     "company": "星禾餐饮",
@@ -192,56 +192,56 @@
         "value": "星禾餐饮(虚构)主营连锁快餐",
         "state": "known",
         "sourceTurnIds": [
-          "d333c42a-a4fe-4b88-bba8-3949329fa689"
+          "fb2ce436-7d4a-4415-a104-8b104e9663a1"
         ]
       },
       "size": {
         "value": "一共 8 家门店",
         "state": "known",
         "sourceTurnIds": [
-          "54267316-c888-4e4f-b280-2792ab07e669"
+          "2cd62f3b-bb29-4b67-9340-67965855e83b"
         ]
       },
       "pain": {
         "value": "没用过 AI 的督导经常漏跟巡店整改",
         "state": "known",
         "sourceTurnIds": [
-          "07879a1f-c934-4268-855e-1f06765e0384"
+          "57cb516b-325e-4c80-b758-2792132e76e6"
         ]
       },
       "process": {
         "value": "督导手工整理问题交由区域经理确认后派单",
         "state": "known",
         "sourceTurnIds": [
-          "19361c38-11b0-4949-af23-4abe0594cc15"
+          "2625ecc3-7088-4083-bb69-0cb90fd26bda"
         ]
       },
       "data": {
         "value": "有分店 Excel 巡店表、匿名点评和闭店手册",
         "state": "known",
         "sourceTurnIds": [
-          "7d8dcf4d-fa44-48a5-b1a4-30b48cf6b752"
+          "fa6f938a-983a-460b-b479-1612654eb7e1"
         ]
       },
       "limits": {
         "value": "只能导入 Excel 且没有系统接口,缺图不能直接结案。",
         "state": "known",
         "sourceTurnIds": [
-          "8aeb9651-7a29-406d-8ab0-c5f94785d2be"
+          "51b59efa-4dec-4e97-b08a-b90444621811"
         ]
       },
       "goal": {
         "value": "先试用 AI 把巡店口述整理成表",
         "state": "known",
         "sourceTurnIds": [
-          "6b71357c-e8f4-486b-aa86-d7f87fa953bc"
+          "09d7e22f-0087-4192-a4e0-014dc8702567"
         ]
       },
       "approver": {
         "value": "区域经理",
         "state": "known",
         "sourceTurnIds": [
-          "19361c38-11b0-4949-af23-4abe0594cc15"
+          "2625ecc3-7088-4083-bb69-0cb90fd26bda"
         ]
       },
       "budget": {
@@ -253,7 +253,7 @@
         "value": "下个月先在两家店试用",
         "state": "known",
         "sourceTurnIds": [
-          "0c016e49-2618-4cb3-abc3-07798fddbb33"
+          "b2ac7903-5988-499e-8709-5b319c4d555c"
         ]
       }
     },
@@ -283,14 +283,14 @@
         "acceptance": "导入两行相同的缺图记录，只出现一条待核项，未经确认不派单",
         "rankReason": "对应当前痛点，从一张巡店表就能核对漏项，派单权留给经理。",
         "sourceTurnIds": [
-          "d333c42a-a4fe-4b88-bba8-3949329fa689",
-          "07879a1f-c934-4268-855e-1f06765e0384",
-          "6b71357c-e8f4-486b-aa86-d7f87fa953bc",
-          "7d8dcf4d-fa44-48a5-b1a4-30b48cf6b752",
-          "19361c38-11b0-4949-af23-4abe0594cc15",
-          "8aeb9651-7a29-406d-8ab0-c5f94785d2be",
-          "0c016e49-2618-4cb3-abc3-07798fddbb33",
-          "54267316-c888-4e4f-b280-2792ab07e669"
+          "fb2ce436-7d4a-4415-a104-8b104e9663a1",
+          "57cb516b-325e-4c80-b758-2792132e76e6",
+          "09d7e22f-0087-4192-a4e0-014dc8702567",
+          "fa6f938a-983a-460b-b479-1612654eb7e1",
+          "2625ecc3-7088-4083-bb69-0cb90fd26bda",
+          "51b59efa-4dec-4e97-b08a-b90444621811",
+          "b2ac7903-5988-499e-8709-5b319c4d555c",
+          "2cd62f3b-bb29-4b67-9340-67965855e83b"
         ],
         "quote": {
           "tasks": [
@@ -381,13 +381,13 @@
         "acceptance": "输入疑似食安投诉，仅生成升级提示，无公开回复",
         "rankReason": "可从已提及的资料入手，可以先验证单条回复，需另备脱敏评价与处理口径。",
         "sourceTurnIds": [
-          "d333c42a-a4fe-4b88-bba8-3949329fa689",
-          "07879a1f-c934-4268-855e-1f06765e0384",
-          "7d8dcf4d-fa44-48a5-b1a4-30b48cf6b752",
-          "8aeb9651-7a29-406d-8ab0-c5f94785d2be",
-          "19361c38-11b0-4949-af23-4abe0594cc15",
-          "0c016e49-2618-4cb3-abc3-07798fddbb33",
-          "54267316-c888-4e4f-b280-2792ab07e669"
+          "fb2ce436-7d4a-4415-a104-8b104e9663a1",
+          "57cb516b-325e-4c80-b758-2792132e76e6",
+          "fa6f938a-983a-460b-b479-1612654eb7e1",
+          "51b59efa-4dec-4e97-b08a-b90444621811",
+          "2625ecc3-7088-4083-bb69-0cb90fd26bda",
+          "b2ac7903-5988-499e-8709-5b319c4d555c",
+          "2cd62f3b-bb29-4b67-9340-67965855e83b"
         ],
         "quote": {
           "tasks": [
@@ -478,12 +478,12 @@
         "acceptance": "同时放入新旧版本，核对引用只来自有效版本且页码可查",
         "rankReason": "建议先核实适用性，先整理有效版本，再让店员核验答案出处。",
         "sourceTurnIds": [
-          "d333c42a-a4fe-4b88-bba8-3949329fa689",
-          "07879a1f-c934-4268-855e-1f06765e0384",
-          "8aeb9651-7a29-406d-8ab0-c5f94785d2be",
-          "19361c38-11b0-4949-af23-4abe0594cc15",
-          "0c016e49-2618-4cb3-abc3-07798fddbb33",
-          "54267316-c888-4e4f-b280-2792ab07e669"
+          "fb2ce436-7d4a-4415-a104-8b104e9663a1",
+          "57cb516b-325e-4c80-b758-2792132e76e6",
+          "51b59efa-4dec-4e97-b08a-b90444621811",
+          "2625ecc3-7088-4083-bb69-0cb90fd26bda",
+          "b2ac7903-5988-499e-8709-5b319c4d555c",
+          "2cd62f3b-bb29-4b67-9340-67965855e83b"
         ],
         "quote": {
           "tasks": [
@@ -561,6 +561,6 @@
     "source": "本机规则匹配",
     "modelRequested": false,
     "pricingVersion": "SAIG-31 v1.1",
-    "pdfUrl": "/api/reports/7226c987-89bb-4efe-b2b6-4a6b3f055d83.pdf"
+    "pdfUrl": "/api/reports/623b3c6b-cc85-4c02-82e9-8161367fd7f1.pdf"
   }
 }

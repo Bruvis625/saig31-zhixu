@@ -8,7 +8,7 @@
     },
     {
       "role": "user",
-      "turnId": "813a013f-fae1-48aa-a2e4-095d774c3723",
+      "turnId": "85bea453-ed2d-4947-aa86-81ed8575059d",
       "field": "business",
       "content": "恒拓精密(虚构)主营精密零件加工。"
     },
@@ -19,7 +19,7 @@
     },
     {
       "role": "user",
-      "turnId": "356c9ae0-c4f9-40c2-b8bf-da4fc4d69bde",
+      "turnId": "edc8f0e3-4acb-4cb4-aa00-e49db414d42d",
       "field": "size",
       "content": "全厂 60 人。"
     },
@@ -30,7 +30,7 @@
     },
     {
       "role": "user",
-      "turnId": "24f6f429-6a46-4cb3-8ab8-eb9e0a78b23a",
+      "turnId": "deca3b03-7988-4bff-b4f1-9f8f091a33ce",
       "field": "pain",
       "content": "询价单常缺公差或材料牌号。想知道 AI 怎样读懂客户的自由描述。"
     },
@@ -41,7 +41,7 @@
     },
     {
       "role": "user",
-      "turnId": "4d2b771e-a566-4155-a299-4ac124a45762",
+      "turnId": "4182218e-6ad5-40db-abf5-87ae13563b5a",
       "field": "process",
       "content": "销售收单后转给工程师核对规格,再由销售报价。"
     },
@@ -52,7 +52,7 @@
     },
     {
       "role": "user",
-      "turnId": "722626ef-effc-457b-a8ed-f13cf443277c",
+      "turnId": "cadd65b4-a826-4898-a7d8-e2ed2a762d17",
       "field": "data",
       "content": "有规格表、维修记录和工艺版本清单,现用表格校验。"
     },
@@ -63,7 +63,7 @@
     },
     {
       "role": "user",
-      "turnId": "c11a8c80-9dd9-4cb4-80b8-b07eb5c4803b",
+      "turnId": "6a6d6a0f-97df-4e9a-9734-1af86a55efac",
       "field": "limits",
       "content": "图纸禁止出域,内网只用脱敏规格,不能自动定价。"
     },
@@ -74,7 +74,7 @@
     },
     {
       "role": "user",
-      "turnId": "ee67bd55-4288-4c36-9879-ed34df84cd93",
+      "turnId": "92b179b1-e593-4a67-a1b8-a660f5d9c433",
       "field": "goal",
       "content": "希望销售先用 AI 读询价原文并圈出规格缺项。"
     },
@@ -85,7 +85,7 @@
     },
     {
       "role": "user",
-      "turnId": "1ca750aa-d5a5-4024-b0b1-5887986d78d2",
+      "turnId": "e922a917-d419-4a1e-b0db-d12c52c7159e",
       "field": "approver",
       "content": "由工艺工程师核准。"
     },
@@ -96,7 +96,7 @@
     },
     {
       "role": "user",
-      "turnId": "8d3634fa-6c23-431d-9658-9af2319d51e2",
+      "turnId": "19915b89-1b21-4dfa-8e76-4fc168480d8c",
       "field": "budget",
       "content": "预算正在审批。"
     },
@@ -107,7 +107,7 @@
     },
     {
       "role": "user",
-      "turnId": "a80b3ecc-e74e-4b36-b0a2-7a5dba77bae0",
+      "turnId": "c6af56b2-078d-40a5-b7e1-8614eed4db95",
       "field": "deadline",
       "content": "跳过，待确认"
     },
@@ -121,56 +121,56 @@
       "value": "恒拓精密(虚构)主营精密零件加工",
       "state": "known",
       "sourceTurnIds": [
-        "813a013f-fae1-48aa-a2e4-095d774c3723"
+        "85bea453-ed2d-4947-aa86-81ed8575059d"
       ]
     },
     "size": {
       "value": "全厂 60 人",
       "state": "known",
       "sourceTurnIds": [
-        "356c9ae0-c4f9-40c2-b8bf-da4fc4d69bde"
+        "edc8f0e3-4acb-4cb4-aa00-e49db414d42d"
       ]
     },
     "pain": {
       "value": "询价单常缺公差或材料牌号，想知道 AI 怎样读懂客户的自由描述",
       "state": "known",
       "sourceTurnIds": [
-        "24f6f429-6a46-4cb3-8ab8-eb9e0a78b23a"
+        "deca3b03-7988-4bff-b4f1-9f8f091a33ce"
       ]
     },
     "process": {
       "value": "销售收单后转给工程师核对规格",
       "state": "known",
       "sourceTurnIds": [
-        "4d2b771e-a566-4155-a299-4ac124a45762"
+        "4182218e-6ad5-40db-abf5-87ae13563b5a"
       ]
     },
     "data": {
       "value": "有规格表、维修记录和工艺版本清单，现用表格校验",
       "state": "known",
       "sourceTurnIds": [
-        "722626ef-effc-457b-a8ed-f13cf443277c"
+        "cadd65b4-a826-4898-a7d8-e2ed2a762d17"
       ]
     },
     "limits": {
       "value": "图纸禁止出域，内网只用脱敏规格，不能自动定价",
       "state": "known",
       "sourceTurnIds": [
-        "c11a8c80-9dd9-4cb4-80b8-b07eb5c4803b"
+        "6a6d6a0f-97df-4e9a-9734-1af86a55efac"
       ]
     },
     "goal": {
       "value": "希望销售先用 AI 读询价原文并圈出规格缺项",
       "state": "known",
       "sourceTurnIds": [
-        "ee67bd55-4288-4c36-9879-ed34df84cd93"
+        "92b179b1-e593-4a67-a1b8-a660f5d9c433"
       ]
     },
     "approver": {
       "value": "工艺工程师",
       "state": "known",
       "sourceTurnIds": [
-        "1ca750aa-d5a5-4024-b0b1-5887986d78d2"
+        "e922a917-d419-4a1e-b0db-d12c52c7159e"
       ]
     },
     "budget": {
@@ -185,7 +185,7 @@
     }
   },
   "report": {
-    "id": "0d683ae5-8cad-4395-aa15-15d27d6509be",
+    "id": "9acb57f6-dd9c-4bea-b02c-03716d83917f",
     "firstUse": "销售只在获准的内网 AI 工具中试填脱敏规格表，不传图纸。表格能查空格，AI 负责从客户来信中找出规格原文。工程师逐字段比对原单，出现臆填就退回人工。",
     "revision": 10,
     "company": "恒拓精密",
@@ -195,56 +195,56 @@
         "value": "恒拓精密(虚构)主营精密零件加工",
         "state": "known",
         "sourceTurnIds": [
-          "813a013f-fae1-48aa-a2e4-095d774c3723"
+          "85bea453-ed2d-4947-aa86-81ed8575059d"
         ]
       },
       "size": {
         "value": "全厂 60 人",
         "state": "known",
         "sourceTurnIds": [
-          "356c9ae0-c4f9-40c2-b8bf-da4fc4d69bde"
+          "edc8f0e3-4acb-4cb4-aa00-e49db414d42d"
         ]
       },
       "pain": {
         "value": "询价单常缺公差或材料牌号，想知道 AI 怎样读懂客户的自由描述",
         "state": "known",
         "sourceTurnIds": [
-          "24f6f429-6a46-4cb3-8ab8-eb9e0a78b23a"
+          "deca3b03-7988-4bff-b4f1-9f8f091a33ce"
         ]
       },
       "process": {
         "value": "销售收单后转给工程师核对规格",
         "state": "known",
         "sourceTurnIds": [
-          "4d2b771e-a566-4155-a299-4ac124a45762"
+          "4182218e-6ad5-40db-abf5-87ae13563b5a"
         ]
       },
       "data": {
         "value": "有规格表、维修记录和工艺版本清单，现用表格校验",
         "state": "known",
         "sourceTurnIds": [
-          "722626ef-effc-457b-a8ed-f13cf443277c"
+          "cadd65b4-a826-4898-a7d8-e2ed2a762d17"
         ]
       },
       "limits": {
         "value": "图纸禁止出域，内网只用脱敏规格，不能自动定价",
         "state": "known",
         "sourceTurnIds": [
-          "c11a8c80-9dd9-4cb4-80b8-b07eb5c4803b"
+          "6a6d6a0f-97df-4e9a-9734-1af86a55efac"
         ]
       },
       "goal": {
         "value": "希望销售先用 AI 读询价原文并圈出规格缺项",
         "state": "known",
         "sourceTurnIds": [
-          "ee67bd55-4288-4c36-9879-ed34df84cd93"
+          "92b179b1-e593-4a67-a1b8-a660f5d9c433"
         ]
       },
       "approver": {
         "value": "工艺工程师",
         "state": "known",
         "sourceTurnIds": [
-          "1ca750aa-d5a5-4024-b0b1-5887986d78d2"
+          "e922a917-d419-4a1e-b0db-d12c52c7159e"
         ]
       },
       "budget": {
@@ -285,14 +285,14 @@
         "acceptance": "缺公差的样单只输出补充清单，不含价格，附图样单被拦截",
         "rankReason": "对应当前痛点，只核查必要规格，原图无需接入，工程师保留定价权。",
         "sourceTurnIds": [
-          "813a013f-fae1-48aa-a2e4-095d774c3723",
-          "24f6f429-6a46-4cb3-8ab8-eb9e0a78b23a",
-          "ee67bd55-4288-4c36-9879-ed34df84cd93",
-          "722626ef-effc-457b-a8ed-f13cf443277c",
-          "4d2b771e-a566-4155-a299-4ac124a45762",
-          "c11a8c80-9dd9-4cb4-80b8-b07eb5c4803b",
-          "1ca750aa-d5a5-4024-b0b1-5887986d78d2",
-          "356c9ae0-c4f9-40c2-b8bf-da4fc4d69bde"
+          "85bea453-ed2d-4947-aa86-81ed8575059d",
+          "deca3b03-7988-4bff-b4f1-9f8f091a33ce",
+          "92b179b1-e593-4a67-a1b8-a660f5d9c433",
+          "cadd65b4-a826-4898-a7d8-e2ed2a762d17",
+          "4182218e-6ad5-40db-abf5-87ae13563b5a",
+          "6a6d6a0f-97df-4e9a-9734-1af86a55efac",
+          "e922a917-d419-4a1e-b0db-d12c52c7159e",
+          "edc8f0e3-4acb-4cb4-aa00-e49db414d42d"
         ],
         "quote": {
           "tasks": [
@@ -383,12 +383,12 @@
         "acceptance": "放入不同机型的同名故障，仅返回同型已结案原单",
         "rankReason": "可从已提及的资料入手，可先按设备编号检索，需核对维修单完整性。",
         "sourceTurnIds": [
-          "813a013f-fae1-48aa-a2e4-095d774c3723",
-          "24f6f429-6a46-4cb3-8ab8-eb9e0a78b23a",
-          "722626ef-effc-457b-a8ed-f13cf443277c",
-          "c11a8c80-9dd9-4cb4-80b8-b07eb5c4803b",
-          "1ca750aa-d5a5-4024-b0b1-5887986d78d2",
-          "356c9ae0-c4f9-40c2-b8bf-da4fc4d69bde"
+          "85bea453-ed2d-4947-aa86-81ed8575059d",
+          "deca3b03-7988-4bff-b4f1-9f8f091a33ce",
+          "cadd65b4-a826-4898-a7d8-e2ed2a762d17",
+          "6a6d6a0f-97df-4e9a-9734-1af86a55efac",
+          "e922a917-d419-4a1e-b0db-d12c52c7159e",
+          "edc8f0e3-4acb-4cb4-aa00-e49db414d42d"
         ],
         "quote": {
           "tasks": [
@@ -479,12 +479,12 @@
         "acceptance": "输入过期版本工单，必须标出新旧版号且保留待核状态",
         "rankReason": "可从已提及的资料入手，版本核对涉及放行风险，先补齐有效版清单。",
         "sourceTurnIds": [
-          "813a013f-fae1-48aa-a2e4-095d774c3723",
-          "24f6f429-6a46-4cb3-8ab8-eb9e0a78b23a",
-          "722626ef-effc-457b-a8ed-f13cf443277c",
-          "c11a8c80-9dd9-4cb4-80b8-b07eb5c4803b",
-          "1ca750aa-d5a5-4024-b0b1-5887986d78d2",
-          "356c9ae0-c4f9-40c2-b8bf-da4fc4d69bde"
+          "85bea453-ed2d-4947-aa86-81ed8575059d",
+          "deca3b03-7988-4bff-b4f1-9f8f091a33ce",
+          "cadd65b4-a826-4898-a7d8-e2ed2a762d17",
+          "6a6d6a0f-97df-4e9a-9734-1af86a55efac",
+          "e922a917-d419-4a1e-b0db-d12c52c7159e",
+          "edc8f0e3-4acb-4cb4-aa00-e49db414d42d"
         ],
         "quote": {
           "tasks": [
@@ -562,6 +562,6 @@
     "source": "本机规则匹配",
     "modelRequested": false,
     "pricingVersion": "SAIG-31 v1.1",
-    "pdfUrl": "/api/reports/0d683ae5-8cad-4395-aa15-15d27d6509be.pdf"
+    "pdfUrl": "/api/reports/9acb57f6-dd9c-4bea-b02c-03716d83917f.pdf"
   }
 }
