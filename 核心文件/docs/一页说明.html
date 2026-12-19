@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>知序 · 企业 AI 诊断台 | 第 31 题</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#192a46;font:10pt/1.57 "Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+main{width:210mm;height:297mm;padding:14mm 15mm 11mm;display:flex;flex-direction:column;justify-content:space-between}
+header,footer,.bar,.row,.calc{display:flex;align-items:center;justify-content:space-between}
+header{font-weight:bold;border-bottom:1px solid #bbc7d7;padding-bottom:9px;letter-spacing:1px}
+strong,.num{color:#b74416}header b{color:#182947;font-size:14pt}
+h1,h2,p{margin:0}h1{font-size:26pt;line-height:1.25;letter-spacing:1px;margin-bottom:8px}
+h2{font-size:13.5pt;margin-bottom:7px}h2 i{font-style:normal;color:#bf481a;font-size:10pt;margin-right:10px}
+.hero{background:#182b4d;color:white;padding:18px 21px;border-radius:13px}.hero p{color:#dbe6f9;font-size:11pt}
+table{border-collapse:collapse;width:100%;text-align:left}th,td{padding:7px 9px;border-bottom:1px solid #dae2ed}
+th{background:#ebf0f8;color:#354d71;font-size:9pt}td:first-child{font-weight:bold;width:18%}td:nth-child(2){width:33%}
+.try{background:#fff4e9;border-left:4px solid #e76830;padding:10px 14px}.try p+p{margin-top:4px}.try b{color:#973610;margin-right:10px}
+.calc{background:#eaf1fb;padding:10px 13px;border-radius:7px;margin-top:7px}.calc b{display:block;font-size:13pt}
+small,footer{font-size:8.7pt;color:#52647c}small{display:block;margin-top:5px}
+footer{border-top:1px solid #b9c7da;padding-top:8px}.line{margin-top:4px}code{font-family:Consolas,"Microsoft YaHei";font-size:9.5pt}
+</style></head>
+<body><main>
+<header><b>知序　<span class="num">/</span>　企业 AI 诊断台</b><span>第 31 题　·　数命 SPU 社区　·　T06</span></header>
+<section class="hero"><h1>企业的第一项 AI 试点，怎么选？</h1><p>从员工熟悉的一份工作材料开始，用有限的访谈识别适用环节。每份报告给出三个可练习的场景、人工审核边界和独立的实施估算。</p></section>
+<section><h2><i>01</i>先试一条巡店记录</h2>
+<div class="try"><p><b>虚构材料</b>A 店第 8 行“冷柜不凉，没拍照”，第 9 行“同一冷柜制冷差”。两行都没填整改人。</p>
+<p><b>给 AI 的指令</b>标出疑似重复，保留原行号，逐行说明缺图情况。未写明的责任人标为待核。</p>
+<p><b>核对结果</b>两行疑似重复，第 8 行缺图，第 9 行图证待核。整改人待核，区域经理确认后才派单。</p></div>
+<small>用表格筛空值，让 AI 归并不同说法。拿原表逐条复查；若漏掉异常或臆造责任人，退回人工处理。</small></section>
+<section><h2><i>02</i>三家虚构企业，三种用法</h2>
+<table><thead><tr><th>首页案例</th><th>员工怎样用 AI</th><th>人工验收要点</th></tr></thead><tbody>
+<tr><td>星禾餐饮</td><td>把口述整理成整改清单</td><td>对照原行，检查漏项、重复与责任人</td></tr>
+<tr><td>恒拓精密</td><td>内网提取匿名询价规格</td><td>“公差照旧”不能推成数值，交工程师复核</td></tr>
+<tr><td>云帆跨境</td><td>提取德语邮件中的真实诉求</td><td>识别“不要退款”，建议转物流，不执行退款</td></tr>
+</tbody></table></section>
+<section><h2><i>03</i>如何复算实施工期与报价</h2><p>以星禾巡店整改为例。五项工作包括约定字段、导入、校验、经理确认清单和异常复测。</p>
+<div class="calc"><span>单人串行开发<b>6 至 11 人天</b></span><span>另加客户确认 2 天<b>8 至 13 个工作日</b></span><span>按日费区间分别核算<b>7,200 至 17,600 元</b></span></div>
+<small>日费按虚构团队 1,200 至 1,600 元估算。模型、算力、商业许可及第三方接口另询，不承诺经营结果。</small></section>
+<section><h2><i>04</i>现场如何验证</h2>
+<p>打开完整项目，运行「启动服务.bat」，查看终端日志。进入文字诊断，或从「更多方式」选择比赛访谈。最多十问，核对企业画像后生成报告，切换建议与报价，再下载并打开 PDF。</p>
+<p class="line">手机与桌面可在右上角切换明暗主题。点「返回首页」查看案例或录音。先取得在场人员同意，语音接通后会在当前浏览器录音，禁止外发的资料请用本机文字模式。</p></section>
+<footer><span>Node.js 24　/　SQLite　/　千问实时语音　/　DeepSeek 报告</span><span>模型来源与验收路径见 README　·　1 / 1</span></footer>
+</main></body></html>
